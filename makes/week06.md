@@ -1,12 +1,12 @@
 ---
-title: "Week 6: How Machines Read"
+title: "How the Machine Learns to Read"
 week: 6
 make_number: 5
 tags: ["distant reading", "Voyant Tools", "text analysis", "Martin Luther King Jr.", "ChatGPT"]
 summary: "I compare Voyant's word-frequency and trend visualizations with GPT's rhetorical reading of Martin Luther King Jr.'s 'I Have a Dream' speech."
 ---
 
-# Week 6: How Machines Read
+# How the Machine Learns to Read
 
 <details>
 <summary>Interactive text explorer</summary>

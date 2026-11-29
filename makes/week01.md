@@ -1,12 +1,12 @@
 ---
-title: "Week 1: Reverse Engineering"
+title: "Behind the Mirror: How DALL-E Makes an Image"
 week: 1
 make_number: 1
 tags: ["reverse engineering", "DALL-E 3", "authorship"]
 summary: "A reverse-engineering analysis of DALL-E 3, its data, systems, human decisions, and conversational design."
 ---
 
-# Week 1: Reverse Engineering
+# Behind the Mirror: How DALL-E Makes an Image
 
 ## Reverse-engineering a DH/AI project: DALL-E 3
 

@@ -1,12 +1,12 @@
 ---
-title: "Week 4: The Road to Aparecida"
+title: "Walking the Distance: The Road to Aparecida"
 week: 4
 make_number: 3
 tags: ["comic", "storytelling", "pilgrimage", "faith", "AI collaboration"]
 summary: "A six-panel comic tells how my pilgrimage to Aparecida became a journey of faith, strength, and gratitude."
 ---
 
-# Week 4: The Road to Aparecida
+# Walking the Distance: The Road to Aparecida
 
 <details>
 <summary>The artifact: six-panel comic</summary>

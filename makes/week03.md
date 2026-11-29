@@ -1,12 +1,12 @@
 ---
-title: "Week 3: AI Selfie"
+title: "Identity Under Two Filters"
 week: 3
 make_number: 2
 tags: ["AI image generation", "identity", "self-portrait", "DALL-E"]
 summary: "Two AI-generated versions of my selfie explore how anime and 1980s visual styles reshape identity."
 ---
 
-# Week 3: AI Selfie
+# Identity Under Two Filters
 
 <details>
 <summary>The artifact: two AI-generated selfies</summary>

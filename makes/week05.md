@@ -1,12 +1,12 @@
 ---
-title: "Week 5: Fully Charged"
+title: "Stuck at 100%: The Fully Charged Loop"
 week: 5
 make_number: 4
 tags: ["GIF", "remix culture", "animation", "repetition"]
 summary: "A looping battery animation turns a familiar charging symbol into a repeated cycle from empty to full and back again."
 ---
 
-# Week 5: Fully Charged
+# Stuck at 100%: The Fully Charged Loop
 
 <details>
 <summary>The artifact: Fully Charged</summary>

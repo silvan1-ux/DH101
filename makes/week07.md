@@ -1,12 +1,12 @@
 ---
-title: "Week 7: The Hidden Infrastructure of AI"
+title: "The Cloud Has a Hidden Geography"
 week: 7
 make_number: 6
 tags: ["counter-mapping", "AI infrastructure", "data centers", "labor", "extraction", "environment"]
 summary: "An interactive map traces the corporate, energy, labor, and extraction networks behind AI's supposedly immaterial cloud."
 ---
 
-# Week 7: The Hidden Infrastructure of AI
+# The Cloud Has a Hidden Geography
 
 <details>
 <summary>Interactive artifact: The Hidden Infrastructure of AI map</summary>

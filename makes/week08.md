@@ -1,12 +1,12 @@
 ---
-title: "Week 8: Networks of Knowledge & Power"
+title: "Follow the Supply Chain"
 week: 8
 make_number: 7
 tags: ["network analysis", "AI supply chain", "power", "labor", "extraction", "Kumu"]
 summary: "A 29-node network traces materials, manufacturers, infrastructure, and AI companies to show supply-chain chokepoints and hidden dependencies."
 ---
 
-# Week 8: Networks of Knowledge & Power
+# Follow the Supply Chain
 
 <details>
 <summary>Interactive artifact: AI supply-chain network</summary>
