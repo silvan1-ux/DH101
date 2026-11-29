@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sustainability &amp; Ethics — The 552-Ton Cloud</title>
+<style>
+:root{--bg:#f4f6f8;--fg:#12151c;--mut:#4a5568;--card:#fff;--acc:#b0006d;--acc2:#006b8f;--dot:#c9d1db}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0d14;--fg:#e6e9f2;--mut:#a3adc2;--card:#141826;--acc:#ff2e97;--acc2:#00e5ff;--dot:#2a3350;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+header,main{max-width:900px;margin:auto;padding:1rem 1.2rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap;padding:.6rem 0;border-bottom:1px solid var(--dot)}
+nav a{color:var(--acc2);text-decoration:none;font-family:"Courier New",monospace}
+a:focus,a:hover{outline:3px solid var(--acc);outline-offset:2px}
+h1{font-family:"Courier New",monospace;color:var(--acc);font-size:2rem;margin:.8rem 0 .2rem}
+h2{font-family:"Courier New",monospace;color:var(--acc2);margin-top:2.4rem}
+.card{background:var(--card);border:1px solid var(--dot);border-radius:8px;padding:1rem 1.2rem;margin:1rem 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.8rem;margin:1rem 0}
+.stat{background:var(--card);border:1px solid var(--dot);border-radius:8px;padding:.8rem 1rem}
+.stat b{display:block;font:700 1.9rem "Courier New",monospace;color:var(--acc)}
+#grid{display:grid;grid-template-columns:repeat(48,1fr);gap:2px;margin-top:.6rem}
+#grid i{aspect-ratio:1;background:var(--dot);border-radius:1px}
+#grid i.on{background:var(--acc)}#grid i.on2{background:var(--acc2)}
+.big{font:700 2.6rem "Courier New",monospace;color:var(--acc);margin-top:.8rem}.btns{display:flex;gap:.5rem;flex-wrap:wrap}button{background:var(--card);color:var(--fg);border:1px solid var(--acc2);border-radius:6px;padding:.5rem .9rem;font:inherit;cursor:pointer}button[aria-pressed="true"]{background:var(--acc2);color:var(--bg)}button:focus{outline:3px solid var(--acc);outline-offset:2px}
+.bar{margin:.9rem 0}.bar span{display:block;font-size:.95rem}.track{display:flex;align-items:center;gap:.6rem}.fill{height:30px;min-width:4px;width:0;background:var(--acc2);border-radius:3px;transition:width 1.2s ease}.fill.big{background:var(--acc)}.track b{font-family:"Courier New",monospace;font-size:1.2rem}
+.note{color:var(--mut);font-size:.9rem}
+a{color:var(--acc2)}
+</style></head><body>
+<header>
+<nav aria-label="Main"><a href="#viz">Visualization</a><a href="#research">My Research</a><a href="#sources">Data Sources</a><a href="#documentation">Research Documentation</a><a href="#reflection">Personal Reflection</a><a href="#systemic">Systemic vs. Individual</a><a href="#statement">Artist Statement</a></nav>
+<h1>The 552-Ton Cloud</h1>
+<p>Track A: Carbon Footprint Visualization. “The cloud” sounds weightless. This page gives it a weight.</p>
+</header>
+<main>
+<section id="viz"><h2>One training run, made visceral</h2>
+<div class="card" role="img" aria-label="Bar chart in NYC–London flights: one flight equals 1, an average US household's yearly emissions equal about 49, and training GPT-3 equals about 560.">
+<h3 style="margin-top:0">Training GPT-3 ≈ 560 transatlantic flights</h3>
+<p class="note">Each bar shows CO₂ expressed in NYC–London passenger flights (986 kg each).</p>
+<div class="bar"><span>One NYC–London flight (1 passenger)</span><div class="track"><div class="fill" data-w="0.18"></div><b>1</b></div></div>
+<div class="bar"><span>Average US household (1 year)</span><div class="track"><div class="fill" data-w="8.7"></div><b>49</b></div></div>
+<div class="bar"><span>GPT-3 training run</span><div class="track"><div class="fill big" data-w="100"></div><b>560</b></div></div>
+<p class="note">Chart: Natan Silva. Source: Course brief; Patterson et al. (2021); Strubell et al. (2019). Also published with <a href="https://datawrapper.dwcdn.net/AyPo6/1/" target="_blank" rel="noopener">Datawrapper</a>.</p></div>
+<div class="stats">
+<div class="stat"><b>560</b>NYC–London flights, one passenger each</div>
+<div class="stat"><b>11.5</b>years of an average US household’s emissions</div>
+<div class="stat"><b>26,000</b>tree-years of CO₂ absorption</div>
+<div class="stat"><b>121M</b>chatbot queries at ~4.55 g each</div></div>
+<div class="card"><p><strong>552 squares = 552 tons of CO₂.</strong> Pick a lens:</p>
+<div class="btns" role="group" aria-label="Comparison lens"><button aria-pressed="true" data-k="homes">US households</button><button aria-pressed="false" data-k="flights">Flights</button><button aria-pressed="false" data-k="trees">Trees</button><button aria-pressed="false" data-k="queries">Chat queries</button></div>
+<div class="big" id="num" aria-live="polite"></div><p id="cap" aria-live="polite"></p>
+<div id="grid" role="img" aria-label="Grid of 552 squares, each one ton of CO2; the first 48 are highlighted as one US household-year."></div></div></section>
+
+<section id="research"><h2>1. My Research</h2>
+<p>I started from the figures in the course brief and checked the math. Dividing 552,000 kg by 986 kg per NYC–London passenger flight gives about 560 flights. Dividing by ~21 kg of CO₂ absorbed per tree per year gives ~26,000 tree-years.</p>
+<p>Following Crawford, I treat these numbers as a floor. Training is one slice. Running models at scale, manufacturing chips, mining minerals and dealing with e-waste add costs that rarely show up in a single headline figure.</p>
+<p><strong>Uncertainties:</strong> the 4.55 g per query estimate varies between studies, many companies do not publish inference energy, and the tree figure depends on species and age. Every number here is an estimate.</p></section>
+
+<section id="sources"><h2>2. Data Sources</h2><ul>
+<li>Crawford, K. (2021). <em>Atlas of AI</em>. Yale University Press.</li>
+<li>Strubell, Ganesh &amp; McCallum (2019). “Energy and Policy Considerations for Deep Learning in NLP.”</li>
+<li>Patterson et al. (2021). “Carbon Emissions and Large Neural Network Training.”</li>
+<li>Greenpeace, “Click Clean” reports (course resource).</li>
+<li>Course brief: GPT-3 ~552 t; ~4.55 g per query; US household ~48 t/yr; NYC–London ~986 kg.</li>
+<li>Tree absorption (~21 kg CO₂/yr): common rule of thumb.</li></ul></section>
+
+<section id="documentation"><h2>Research Documentation</h2>
+<p><strong>Sources.</strong> My main data came from the course brief: GPT-3 training at about 552 tons of CO₂, about 4.55 g of CO₂ per ChatGPT query, about 48 tons a year for an average US household, and about 986 kg for one passenger on a NYC–London flight. For context I drew on Strubell, Ganesh and McCallum (2019), Patterson et al. (2021), Greenpeace’s Click Clean reports, and Kate Crawford’s <em>Atlas of AI</em>. I built the bar chart with Datawrapper and the interactive grid in HTML. I used an AI assistant to help build the page and draft text, as the assignment allowed, and I checked the calculations myself.</p>
+<p><strong>Calculations.</strong> 552,000 kg ÷ 986 kg ≈ 560 flights. 552 t ÷ 48 t ≈ 11.5 household-years. 552,000 kg ÷ 21 kg per tree per year ≈ 26,000 tree-years. 552 t ÷ 4.55 g ≈ 121 million queries. For my own use, 2.5 queries a day × 4.55 g is about 4 kg a year.</p>
+<p><strong>Hardest data to find.</strong> The per-query figure. Companies rarely publish how much energy a model uses when it answers questions, so the numbers in circulation are outside estimates that differ from study to study. The tree figure was also hard to pin down, because absorption depends on species, age and climate. I used about 21 kg a year as a rule of thumb.</p>
+<p><strong>Uncertainties.</strong> First, the 552-ton figure covers training only. It leaves out chip manufacturing, mining, data-center construction, cooling water and e-waste, so the real cost is higher. Second, the grams-per-query estimate is contested and changes with the model and the electricity source. Third, comparing a flight to a query mixes very different events, so these comparisons build intuition and are not exact. Fourth, my own usage is an estimate: a research session involves many messages, so my real total is probably above 2.5 queries a day.</p></section>
+
+<section id="reflection"><h2>3. Personal Reflection</h2>
+<h3>My AI use habits</h3>
+<p>I use AI two or three times a day, mostly to research for my classes and sometimes to answer a question outside school.</p>
+<h3>Estimated impact</h3>
+<p>At about 2.5 queries a day and 4.55 g each, that is roughly 11 g of CO₂ a day, or about 4 kg a year. That is around 0.4% of one NYC–London flight and well under 0.01% of an average US household’s year. Real use is probably higher, because one research session involves many messages.</p>
+<h3>What I’m willing to change</h3>
+<p>I can make my use more intentional. I will stop using AI for quick questions that a regular search can answer, and I will not generate images or video just for fun. These are small changes, but they are the ones I control.</p>
+<h3>What I can’t/won’t change (and why)</h3>
+<p>I will not give up AI for school research, because it saves me real time and I am studying to work in tech. What worries me is not my few queries but large-scale corporate use, which multiplies this cost millions of times. That is why my answer to “who is responsible?” is mostly not individuals.</p></section>
+
+<section id="systemic"><h2>4. Systemic vs. Individual</h2>
+<p><strong>What individuals can do:</strong> use AI with intent, skip wasteful uses such as generating images for fun, and ask schools and employers how much AI they use and what it costs.</p>
+<p><strong>What requires systemic change:</strong> clean electricity for data centers, mandatory reporting of training and inference emissions, rules on where data centers are built and how much water they use, and standards for mining and e-waste. A student cannot see or change any of these.</p>
+<p><strong>Who is responsible?</strong> Crawford shows that AI depends on continuous extraction of minerals, energy and water, with the benefits concentrated in wealthy places and the costs carried by ecosystems and marginalized communities. The “cloud” metaphor hides this. Responsibility therefore sits mostly with the companies that choose the scale and the governments that regulate them. Individuals still matter, as a source of pressure and as future builders: I will work in tech, and I can ask about cost before something is built.</p></section>
+
+<section id="statement"><h2>Artist Statement</h2>
+<p>What concerns me most is the cost I cannot see. When I ask a chatbot a question, the answer appears in seconds and feels free, so the carbon behind it never enters my decision. Kate Crawford describes the cloud as a metaphor that hides a material reality, and my visualization tries to remove that hiding. Turning 552 tons of CO₂ into 560 flights, and into 552 squares on a grid, gave an abstract number a weight I could feel. What worries me is not my own two or three queries a day, which add up to about 4 kg a year. It is the same cost multiplied by millions of users and by companies running models at scale, along with the mining, water and electricity behind it.</p>
+<p>Can AI be sustainable? Possibly, but not on its own. It would take clean electricity for data centers, honest and standardized reporting of training and usage emissions, and a habit of asking whether a task really needs a giant model. Efficiency gains alone tend to be absorbed by growth, so a more efficient AI can still mean more total harm.</p>
+<p>My responsibility is smaller than that of the companies that choose the scale, but it is not zero. I will keep using AI for school research because it helps me learn, and I won’t pretend my choices alone solve the problem. Still, I can use it more intentionally: I will stop using AI for quick questions a search engine can answer, and I will not generate images or video just for fun. My bigger responsibility is the career I am choosing. I want to work in tech, and I want to be the person who asks about the environmental cost before something is built, not after it launches.</p>
+<p class="note">AI disclosure: I used an AI assistant to help build this page, as the assignment allowed. I reviewed the data and wrote the reflection from my own habits.</p></section>
+</main>
+<script>
+document.querySelectorAll('.fill').forEach(f=>setTimeout(()=>f.style.width='calc('+f.dataset.w+'% * 0.85)',200));
+const g=document.getElementById('grid');
+for(let i=0;i<552;i++)g.appendChild(document.createElement('i'));
+const C={
+homes:["11.5","years of an average US household’s emissions. The 48 highlighted squares are one year (~48 tons)."],
+flights:["560","NYC–London passenger flights (986 kg each). The highlighted square is about one flight."],
+trees:["26,286","tree-years of CO₂ absorption needed (a mature tree absorbs ~21 kg a year)."],
+queries:["121,318,681","chatbot queries at ~4.55 g of CO₂ each (a contested estimate). One single flight equals about 217,000 of them: that is why this number is so much bigger than the others."]};
+let tk=0;
+function setNum(k){const n=document.getElementById('num'),t=++tk;
+if(k!=='queries'){n.textContent=C[k][0];return}
+const T=121318681,D=3000,st=performance.now();
+(function f(now){if(t!==tk)return;const p=Math.min(1,(now-st)/D),e=1-Math.pow(1-p,3);
+n.textContent=Math.round(T*e).toLocaleString('en-US');
+const c=Math.round(552*e);[...g.children].forEach((x,i)=>x.className=i<c?'on':'');
+if(p<1)requestAnimationFrame(f)})(st)}
+function show(k){[...g.children].forEach((e,i)=>{e.className=((k==='homes'&&i<48)||(k==='flights'&&i<1)||k==='trees'||k==='queries')?'on':''});
+setNum(k);
+document.getElementById('cap').textContent=C[k][1];
+document.querySelectorAll('.btns button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+document.querySelectorAll('.btns button').forEach(b=>b.onclick=()=>show(b.dataset.k));
+show('homes');
+</script></body></html>

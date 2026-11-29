@@ -493,7 +493,7 @@ body.no-scanlines .scanlines {
 
 .cyber-btn.magenta:hover {
   background: var(--neon-magenta);
-  color: #fff;
+  color: var(--bg-primary);
   box-shadow: var(--neon-magenta-glow);
 }
 
@@ -1769,6 +1769,29 @@ body.no-scanlines .scanlines {
   margin-right: 1rem;
 }
 
+.make11-embed {
+  margin: 1rem 0;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background: #f4f6f8;
+}
+
+.make11-embed iframe {
+  display: block;
+  width: 100%;
+  height: min(78vh, 52rem);
+  min-height: 34rem;
+  border: 0;
+  background: #f4f6f8;
+}
+
+@media (max-width: 640px) {
+  .make11-embed iframe {
+    height: 70vh;
+    min-height: 38rem;
+  }
+}
+
 .activity-figure {
   margin: 1rem 0;
 }
@@ -1900,3 +1923,97 @@ body.no-scanlines .scanlines {
   }
 }
 
+.pitch-generator {
+  margin: 1.25rem 0;
+  border: 1px solid var(--border-color);
+  background: rgba(5, 6, 10, 0.96);
+}
+
+.pitch-generator-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pitch-featured {
+  min-height: 8rem;
+  display: grid;
+  align-content: center;
+  padding: 1.25rem;
+  border-left: 3px solid var(--neon-cyan);
+  background: linear-gradient(90deg, rgba(0, 240, 255, 0.08), transparent);
+}
+
+.pitch-label {
+  margin: 0 0 0.55rem;
+  color: var(--neon-cyan);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+}
+
+.pitch-output {
+  margin: 0;
+  color: var(--text-bright);
+  font-family: var(--font-mono);
+  font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+  line-height: 1.55;
+}
+
+.pitch-history {
+  padding: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.pitch-history h3 {
+  margin-top: 0;
+}
+
+.pitch-history ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  padding-left: 1.8rem;
+}
+
+.pitch-history li {
+  padding: 0.75rem 0.8rem;
+  border: 1px solid rgba(0, 240, 255, 0.16);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.pitch-status {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-top: 1px dashed var(--border-color);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.curated-pitches {
+  display: grid;
+  gap: 0.9rem;
+  padding-left: 1.5rem;
+}
+
+.curated-pitches li {
+  padding: 0.85rem 1rem;
+  border-left: 2px solid var(--neon-magenta);
+  background: rgba(255, 0, 255, 0.035);
+  line-height: 1.55;
+}
+
+.curated-pitches li span {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .pitch-history ol {
+    grid-template-columns: 1fr;
+  }
+}
