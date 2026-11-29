@@ -415,7 +415,7 @@
         card.hidden = !(matchesTag && matchesQuery);
         if (!card.hidden) visibleCount += 1;
       });
-      if (resultCount) resultCount.textContent = `${visibleCount} of ${cards.length} course weeks shown.`;
+      if (resultCount) resultCount.textContent = `${visibleCount} of ${cards.length} projects shown.`;
     }
 
     filterButtons.forEach((button) => {
@@ -890,6 +890,97 @@
     });
   }
 
+  function initPitchGenerator() {
+    const generator = document.querySelector('[data-pitch-generator]');
+    if (!generator) return;
+
+    const prefixes = ['Pet', 'Nap', 'Zen', 'Fin', 'Snack', 'Ghost', 'Quik', 'Broo', 'Yee', 'Moo'];
+    const suffixes = ['ly', 'ify', 'hub', 'stack', 'ora', 'verse', 'oo', 'ster'];
+    const targets = [
+      'cats who work remotely',
+      'grandparents who invest in crypto',
+      'sleep-deprived programmers',
+      'New York pigeons',
+      'Denison freshmen',
+      'ghosts having a midlife crisis',
+      'anxious cows',
+      'people who hate Mondays',
+      'houseplants'
+    ];
+    const famous = ['Netflix', 'Airbnb', 'Spotify', 'Tinder', 'LinkedIn', 'Duolingo', 'Uber'];
+    const products = [
+      'a meditation app',
+      'a marketplace for excuses',
+      'a hug subscription service',
+      'a networking app',
+      'an online course platform'
+    ];
+    const technologies = [
+      'blockchain',
+      'machine learning',
+      'artificial intelligence',
+      'augmented reality',
+      'quantum computing',
+      'a very complicated spreadsheet'
+    ];
+    const edges = [
+      'an office inside an empty metaverse',
+      'ten founders and no customers',
+      'a revenue model yet to be discovered',
+      'zero employees',
+      'a dog as CEO'
+    ];
+    const closers = [
+      'We are pre-revenue, but extremely confident.',
+      'We are pre-revenue, but very optimistic.',
+      'We are pre-revenue, but completely out of touch with reality.',
+      'Our investors are thrilled.',
+      'Our investors are confused.',
+      'Our investors are silent.',
+      'Our investors are still waiting for the product.',
+      'We have already raised $17.',
+      'We have already raised $2 million.',
+      'We have already raised $1 billion.',
+      'We have already raised three pizzas.'
+    ];
+    const output = generator.querySelector('[data-pitch-output]');
+    const history = generator.querySelector('[data-pitch-history]');
+    const list = generator.querySelector('[data-pitch-list]');
+    const status = generator.querySelector('[data-pitch-status]');
+
+    function pick(items) {
+      return items[Math.floor(Math.random() * items.length)];
+    }
+
+    function companyName() {
+      return `${pick(prefixes)}${pick(suffixes)}`;
+    }
+
+    function makePitch() {
+      const company = companyName();
+      if (Math.random() < 0.58) {
+        return `${company} is the ${pick(famous)} for ${pick(targets)}, powered by ${pick(technologies)}. ${pick(closers)}`;
+      }
+      return `Meet ${company}: ${pick(products)} for ${pick(targets)}, with ${pick(technologies)} and ${pick(edges)}. ${pick(closers)}`;
+    }
+
+    generator.querySelector('[data-pitch-single]').addEventListener('click', () => {
+      output.textContent = makePitch();
+      status.textContent = 'One new pitch generated. The rules stayed the same; the combinations changed.';
+    });
+
+    generator.querySelector('[data-pitch-batch]').addEventListener('click', () => {
+      list.replaceChildren();
+      for (let index = 0; index < 20; index += 1) {
+        const item = document.createElement('li');
+        item.textContent = makePitch();
+        list.appendChild(item);
+      }
+      history.hidden = false;
+      status.textContent = 'Generated 20 pitches. Compare them by surprise, coherence, humor, and grammar.';
+    });
+  }
+
   // --- Boot sequence ---
   document.addEventListener('DOMContentLoaded', () => {
     initCyberCanvas();
@@ -898,9 +989,9 @@
     initFiltering();
     initActivityIndex();
     initTextExplorer();
+    initPitchGenerator();
     initImageLightbox();
     initAnimatedMedia();
     initControls();
   });
 })();
-

@@ -1,4 +1,4 @@
-# Week 10 – Games & Play
+# When a Game Starts Teaching Us
 
 ## The Artifact
 Describe or embed your artifact here.

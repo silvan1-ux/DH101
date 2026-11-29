@@ -18,16 +18,16 @@ permalink: /makes/
         {% assign activity = activities | where: "week", week | first %}
         <li class="{% if activity %}timeline-complete{% elsif week == 2 %}timeline-none{% else %}timeline-missing{% endif %}">
           {% if activity %}
-            <a href="{{ site.baseurl }}{{ activity.url }}" aria-label="{{ activity.title }}">W{{ week }}</a>
+            <a href="{{ site.baseurl }}{{ activity.url }}" aria-label="{{ activity.title }}">{{ activity.make_number | default: week }}</a>
           {% elsif week == 2 %}
-            <span aria-label="Week 2: no activity, website-building week">W{{ week }}</span>
+            <span aria-label="No project for this course period">—</span>
           {% else %}
-            <a href="#week-{{ week }}" aria-label="Week {{ week }}: source PDF missing">W{{ week }}</a>
+            <a href="#week-{{ week }}" aria-label="Project {{ week | minus: 1 }}: source needed">{{ week | minus: 1 }}</a>
           {% endif %}
         </li>
       {% endfor %}
     </ol>
-    <p class="timeline-legend"><span>Published</span><span>No activity</span><span>Source PDF missing</span></p>
+    <p class="timeline-legend"><span>Published project</span><span>Website project</span><span>Source needed</span></p>
   </nav>
 
   <div class="activity-controls">
@@ -57,8 +57,7 @@ permalink: /makes/
       {% assign activity = activities | where: "week", week | first %}
       <article class="activity-card {% unless activity %}activity-card-placeholder{% endunless %}" id="week-{{ week }}" data-activity-card data-tags="{% if activity.tags %}{{ activity.tags | join: '|' | downcase | escape }}{% endif %}" data-search="{% if activity %}{{ activity.title | downcase | escape }} {{ activity.summary | downcase | escape }}{% else %}week {{ week }} source pdf missing{% endif %}">
         <p class="activity-card-meta">
-          <span>WEEK {{ week }}</span>
-          {% if activity %}<span>MAKE {{ activity.make_number }}</span>{% elsif week == 2 %}<span>NO MAKE</span>{% else %}<span>SOURCE NEEDED</span>{% endif %}
+          {% if activity %}<span>PROJECT {{ activity.make_number }}</span>{% elsif week == 2 %}<span>WEBSITE PROJECT</span>{% else %}<span>SOURCE NEEDED</span>{% endif %}
         </p>
         {% if activity %}
           <h2><a href="{{ site.baseurl }}{{ activity.url }}">{{ activity.title }}</a></h2>
@@ -68,12 +67,12 @@ permalink: /makes/
           </ul>
           <a class="card-btn" href="{{ site.baseurl }}{{ activity.url }}">Open activity</a>
         {% elsif week == 2 %}
-          <h2>No Make this week</h2>
-          <p>Week 2 was spent building this website.</p>
+          <h2>Building the website</h2>
+          <p>This part of the semester was dedicated to designing and developing my digital portfolio.</p>
         {% else %}
           <!-- TODO: Add this activity only after its matching source PDF is available. -->
           {% assign make_number = week | minus: 1 %}
-          <h2>Week {{ week }} // Make {{ make_number }}</h2>
+          <h2>Project {{ make_number }}</h2>
           <p>No matching activity PDF was found in <code>assets/pdfs/</code>. This activity has not been filled in.</p>
           {% if week == 8 %}
             <!-- TODO: Add a verified Kumu URL and meaningful embed text alternative when available. -->
