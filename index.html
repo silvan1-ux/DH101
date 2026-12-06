@@ -2,30 +2,32 @@
 layout: null
 ---
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
-  <title>DH101 — Critical Making in the Age of AI | Research Archive & Portfolio</title>
-  <meta name="description" content="Digital Humanities 101 Spring 2026. Portfólio acadêmico e arquivo de pesquisa crítica sobre fabricação digital, inteligência artificial e cultura computacional.">
+  <title>DH101 // CRITICAL MAKING CYBERDECK</title>
+  <meta name="description" content="Digital Humanities 101 - Spring 2026 Critical Making in the Age of AI Research Terminal & Portfolio">
   
   <!-- Cyberpunk Theme Stylesheet -->
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/cyberpunk.css">
 </head>
 <body>
+  <!-- Ambient Cyber Particle Canvas -->
+  <canvas id="cyber-canvas"></canvas>
 
-  <!-- Site Header -->
-  <header class="site-header">
+  <!-- CRT Scanlines Overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cyberpunk HUD Header -->
+  <header class="cyber-header">
     <div class="header-inner">
       <a href="{{ site.baseurl }}/" class="brand-wrapper">
         <span class="brand-glitch">DH101</span>
         <span class="brand-badge">CYBERDECK v2.6</span>
       </a>
 
-      <button class="mobile-toggle-btn" aria-label="Abrir menu de navegação" aria-expanded="false">☰</button>
+      <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
 
       <nav class="cyber-nav">
         <a href="#deck" class="nav-link active">DECK</a>
@@ -36,40 +38,43 @@ layout: null
         <a href="{{ site.baseurl }}/accessibility.html" class="nav-link">ACCESSIBILITY</a>
       </nav>
 
-      <div class="header-actions">
-        <button class="theme-toggle-btn" role="switch" aria-label="Alternar tema de cor" aria-checked="false">
-          <span class="theme-toggle-dot"></span>
-          <span class="theme-label">DARK</span>
+      <div class="hud-controls">
+        <div class="hud-pill" id="hud-clock">2026.01.01 // 00:00:00 UTC</div>
+        <button class="hud-btn active" id="toggle-audio" title="Toggle Sound FX">
+          🔊 <span class="btn-label">AUDIO</span>
+        </button>
+        <button class="hud-btn active" id="toggle-scanlines" title="Toggle CRT Scanlines">
+          📺 <span class="btn-label">CRT</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Main Content Container -->
-  <main class="site-container">
+  <!-- Main Cyberdeck Container -->
+  <main class="cyber-container" id="deck">
 
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="hero-meta-bar">
-        <div class="hero-meta-tag">
-          <span class="live-dot"></span>
-          <span>ARQUIVO ACADÊMICO // DH101</span>
-        </div>
-        <div>SEMESTRE: SPRING 2026</div>
-        <div>DIGITAL HUMANITIES & CRITICAL MAKING</div>
+    <!-- Hero Mission Control -->
+    <section class="cyber-hero">
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+
+      <div class="hero-subtitle">
+        <span class="pulse-dot"></span>
+        <span>NODE: DH101 // OPERATIVE INTERFACE ACTIVE</span>
       </div>
 
       <h1 class="hero-title">
-        CRITICAL MAKING <br>
-        <span class="title-italic">in the age of</span> <br>
-        ARTIFICIAL INTELLIGENCE
+        CRITICAL MAKING <span class="accent">//</span> IN THE AGE OF <span class="accent-pink">AI</span>
       </h1>
 
-      <div class="hero-columns">
-        <div>
-          <p class="hero-lead">
-            Investigação crítica e especulativa sobre as fronteiras entre a matéria física e o código generativo. Um arquivo semestral contendo artefatos de engenharia reversa, experimentos de fabricação, ensaios filosóficos e uma contabilidade ética da co-criação humano-máquina.
-          </p>
+      <div class="hero-dispatch">
+        <p>
+          [SYSTEM DISPATCH 2026]: Speculative inquiries into digital fabrication, algorithmic agency, reverse engineering, and techno-cultural resistance. Documenting weekly physical/computational artifacts, neural reflections, and ethical human-machine co-creation across the semester matrix.
+          <span class="typed-cursor">_</span>
+        </p>
+      </div>
 
       <!-- Quick Action Buttons -->
       <div class="cyber-btn-group">
@@ -87,60 +92,58 @@ layout: null
         </button>
       </div>
 
-        <div class="hero-stats-grid">
-          <div class="stat-item">
-            <span class="stat-number">12</span>
-            <span class="stat-label">Projetos Maker</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">13</span>
-            <span class="stat-label">Reflexões Críticas</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">05</span>
-            <span class="stat-label">Diretrizes Nucleares</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">01</span>
-            <span class="stat-label">Ledger de IA</span>
-          </div>
+      <!-- Diagnostics Telemetry Bar -->
+      <div class="diag-bar">
+        <div class="diag-item">
+          <div class="diag-label">Maker Dispatches</div>
+          <div class="diag-value">12 PROJECTS</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Neural Reflections</div>
+          <div class="diag-value">13 LOGS</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Core Protocols</div>
+          <div class="diag-value">05 MODULES</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Security Clearance</div>
+          <div class="diag-value" style="color: var(--neon-green);">UNRESTRICTED</div>
         </div>
       </div>
     </section>
 
-    <!-- Filter & Search Module -->
-    <section class="filter-module" aria-label="Filtros de conteúdo">
-      <div class="filter-segments">
-        <button class="filter-pill active" data-filter="all">Todos os Itens</button>
-        <button class="filter-pill" data-filter="protocols">Protocolos</button>
-        <button class="filter-pill" data-filter="makes">Projetos Maker</button>
-        <button class="filter-pill" data-filter="reflections">Reflexões</button>
-        <button class="filter-pill" data-filter="ai-log">Registro IA</button>
+    <!-- Global Filter & Search Bar -->
+    <section class="filter-bar">
+      <div class="search-box-wrapper">
+        <span class="search-icon">&gt;</span>
+        <input type="text" id="deck-search" class="search-input" placeholder="SEARCH MATRIX (e.g. reverse engineering, remix, ecology, selfie)..." aria-label="Search dispatches and protocols">
       </div>
 
-      <div class="search-field-wrapper">
-        <span class="search-icon-symbol" aria-hidden="true">⌕</span>
-        <input type="text" id="editorial-search" class="search-field" placeholder="Buscar por tema, semana ou conceito..." aria-label="Buscar no acervo acadêmico">
+      <div class="filter-pills">
+        <button class="filter-btn active" data-filter="all">ALL NODES</button>
+        <button class="filter-btn" data-filter="protocols">PROTOCOLS</button>
+        <button class="filter-btn" data-filter="makes">MAKER LOGS</button>
+        <button class="filter-btn" data-filter="reflections">REFLECTIONS</button>
+        <button class="filter-btn" data-filter="ai-log">AI SYNTHESIS</button>
       </div>
     </section>
 
     <!-- SECTION 1: CORE PROTOCOLS -->
-    <section class="content-section" id="protocols">
-      <div class="section-lead-row">
-        <h2 class="section-heading">01 / Protocolos Nucleares</h2>
-        <span class="section-counter">05 DIRETRIZES FUNDAMENTAIS</span>
+    <section id="protocols" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-cyan);">&gt;</span> CORE PROTOCOLS
+        </h2>
+        <span class="section-tag">// FOUNDATIONAL SYSTEM DIRECTIVES</span>
       </div>
 
-      <div class="editorial-grid">
+      <div class="cyber-grid">
         <!-- About Me -->
-        <article class="editorial-card" data-category="protocols">
-          <div>
-            <div class="card-top">
-              <span class="card-index">01.1 // PERFIL</span>
-              <span class="tag-badge">AUTOR</span>
-            </div>
-            <h3 class="card-title">Dossiê do Autor</h3>
-            <p class="card-summary">Trajetória acadêmica, interesses de pesquisa em Humanidades Digitais e motivações de estudo neste semestre.</p>
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.01]</span>
+            <span class="card-status core">DOSSIER</span>
           </div>
           <h3 class="card-title">Operative Dossier</h3>
           <p class="card-desc">Personal profile, background, academic trajectory, and critical research interests in Digital Humanities.</p>
@@ -148,17 +151,13 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/about.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AUTHOR DOSSIER</a>
           </div>
-        </article>
+        </div>
 
         <!-- How I Use AI -->
-        <article class="editorial-card" data-category="protocols">
-          <div>
-            <div class="card-top">
-              <span class="card-index">01.2 // ÉTICA</span>
-              <span class="tag-badge">METODOLOGIA</span>
-            </div>
-            <h3 class="card-title">Política de Uso de IA</h3>
-            <p class="card-summary">Princípios éticos, limites metodológicos e critérios de atribuição adotados na colaboração com modelos generativos.</p>
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.02]</span>
+            <span class="card-status online">POLICY</span>
           </div>
           <h3 class="card-title">How I Use AI</h3>
           <p class="card-desc">Methodological framework, boundaries, ethical principles, and disclosure standards for human-machine co-creation.</p>
@@ -166,34 +165,26 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'HOW I USE AI // PROTOCOL')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/how-i-use-ai.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AI USE POLICY</a>
           </div>
-        </article>
+        </div>
 
         <!-- Accessibility -->
-        <article class="editorial-card" data-category="protocols">
-          <div>
-            <div class="card-top">
-              <span class="card-index">01.3 // INCLUSÃO</span>
-              <span class="tag-badge">ACESSIBILIDADE</span>
-            </div>
-            <h3 class="card-title">Declaração de Acessibilidade</h3>
-            <p class="card-summary">Diretrizes de design universal, contraste visual, semântica inclusiva e suporte a tecnologias assistivas.</p>
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.03]</span>
+            <span class="card-status logged">AUDIT</span>
           </div>
           <h3 class="card-title">Accessibility Statement</h3>
           <p class="card-desc">Universal design considerations, screen reader readiness, semantic hierarchy, color contrast, and inclusive computing.</p>
           <div class="card-actions">
             <a href="{{ site.baseurl }}/accessibility.html" class="card-btn" >READ ACCESSIBILITY STATEMENT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Sustainability -->
-        <article class="editorial-card" data-category="protocols">
-          <div>
-            <div class="card-top">
-              <span class="card-index">01.4 // ECOLOGIA</span>
-              <span class="tag-badge">SUSTENTABILIDADE</span>
-            </div>
-            <h3 class="card-title">Sustentabilidade Digital</h3>
-            <p class="card-summary">Análise crítica sobre a pegada de carbono, gastos energéticos de servidores e custos ecológicos da inteligência artificial.</p>
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.04]</span>
+            <span class="card-status standby">ECOLOGY</span>
           </div>
           <h3 class="card-title">Sustainability</h3>
           <p class="card-desc">Ecological footprint analysis of digital infrastructure, carbon costs of compute, and minimalist hosting paradigms.</p>
@@ -201,17 +192,13 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('pages/sustainability.html', 'SUSTAINABILITY MANIFESTO')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/sustainability.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW SUSTAINABILITY STATEMENT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Markdown Field Guide -->
-        <article class="editorial-card" data-category="protocols">
-          <div>
-            <div class="card-top">
-              <span class="card-index">01.5 // GUIA</span>
-              <span class="tag-badge">DOCUMENTAÇÃO</span>
-            </div>
-            <h3 class="card-title">Guia de Formatação Markdown</h3>
-            <p class="card-summary">Manual de referência de boas práticas editoriais, links relativos, formatação de imagens e estruturação de ensaios.</p>
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.05]</span>
+            <span class="card-status core">SYNTAX</span>
           </div>
           <h3 class="card-title">Markdown Field Guide</h3>
           <p class="card-desc">Technical manual on structured typography, front matter, relative asset linkage, and weekly reflection formatting.</p>
@@ -219,7 +206,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('pages/markdown-guide.html', 'MARKDOWN FIELD GUIDE')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/markdown-guide.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW MARKDOWN GUIDE</a>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
@@ -254,7 +241,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week01.html', 'BEHIND THE MIRROR')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week01.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 02 -->
         <div class="cyber-card" data-category="makes">
@@ -268,7 +255,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week03.html', 'IDENTITY UNDER TWO FILTERS')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week03.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 03 -->
         <div class="cyber-card" data-category="makes">
@@ -282,7 +269,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week04.html', 'THE ROAD TO APARECIDA')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week04.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 04 -->
         <div class="cyber-card" data-category="makes">
@@ -296,7 +283,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week05.md', 'FULLY CHARGED')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week05.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 05 -->
         <div class="cyber-card" data-category="makes">
@@ -310,7 +297,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week06.md', 'HOW MACHINES READ')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week06.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 06 -->
         <div class="cyber-card" data-category="makes">
@@ -324,7 +311,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week07.md', 'HIDDEN INFRASTRUCTURE')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week07.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 07 -->
         <div class="cyber-card" data-category="makes">
@@ -338,7 +325,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week08.md', 'FOLLOW THE SUPPLY CHAIN')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week08.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 08 -->
         <div class="cyber-card" data-category="makes">
@@ -352,7 +339,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week09.md', 'BOTS & GENERATORS')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week09.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 09 -->
         <div class="cyber-card" data-category="makes">
@@ -366,7 +353,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week10.md', 'GAMES & PLAY')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week10.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 10 -->
         <div class="cyber-card" data-category="makes">
@@ -380,7 +367,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week11.md', 'AI & LABOR')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week11.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 11 -->
         <div class="cyber-card" data-category="makes">
@@ -394,7 +381,7 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week12.md', 'AI & ECOLOGY')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week12.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
 
         <!-- Project 12 -->
         <div class="cyber-card" data-category="makes">
@@ -408,16 +395,18 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('makes/week13.md', 'FUTURES OF AI')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/makes/week13.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
     {% endcomment %}
     <!-- SECTION 3: NEURAL REFLECTIONS -->
-    <section class="content-section" id="reflections">
-      <div class="section-lead-row">
-        <h2 class="section-heading">03 / Reflexões Críticas</h2>
-        <span class="section-counter">13 ENSAIOS TEMÁTICOS</span>
+    <section id="reflections" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-magenta);">&gt;</span> NEURAL REFLECTIONS
+        </h2>
+        <span class="section-tag" style="color: var(--neon-magenta); border-color: var(--neon-magenta-dim);">// CRITICAL DISPATCHES & INQUIRY</span>
       </div>
 
       <div class="cyber-grid">
@@ -645,23 +634,19 @@ layout: null
     </section>
 
     <!-- SECTION 4: AI LOG MATRIX -->
-    <section class="content-section" id="ai-log">
-      <div class="section-lead-row">
-        <h2 class="section-heading">04 / Registro de Proveniência de IA</h2>
-        <span class="section-counter">TRANSPARÊNCIA & REPRODUTIBILIDADE</span>
+    <section id="ai-log" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-green);">&gt;</span> AI SYNTHESIS LOG // AUDIT TRAIL
+        </h2>
+        <span class="section-tag" style="color: var(--neon-green); border-color: var(--neon-green-dim);">// TRANSPARENCY & TRACEABILITY</span>
       </div>
 
-      <div class="editorial-grid">
-        <article class="editorial-card" data-category="ai-log" style="grid-column: 1 / -1;">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REGISTRO DE PROVENIÊNCIA</span>
-              <span class="tag-badge">AUDITÁVEL</span>
-            </div>
-            <h3 class="card-title">Ledger de Uso e Atribuição de IA</h3>
-            <p class="card-summary">
-              Toda interação e auxílio fornecido por inteligência artificial ao longo da disciplina é registrado com rigor: prompts textuais exatos, saídas produzidas pelas ferramentas, intervenções humanas aceitas ou recusadas e a justificativa metodológica por trás de cada decisão.
-            </p>
+      <div class="cyber-grid">
+        <div class="cyber-card" data-category="ai-log" style="grid-column: 1 / -1;">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-green);">[AI.LOG.TEMPLATE]</span>
+            <span class="card-status online">AUDITABLE</span>
           </div>
           <h3 class="card-title">Machine Attribution & Prompt Ledger</h3>
           <p class="card-desc">
@@ -671,61 +656,40 @@ layout: null
             <button class="card-btn" onclick="openCyberDoc('ai-log/template-ai-log.md', 'AI SYNTHESIS LOG TEMPLATE')">INSPECT LOG TEMPLATE</button>
             <a href="{{ site.baseurl }}/ai-log/template-ai-log.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN AI ATTRIBUTION LOG TEMPLATE</a>
           </div>
-        </article>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Minimalist Reading Modal / Drawer -->
-  <div class="editorial-modal" id="editorial-modal" role="dialog" aria-modal="true" aria-labelledby="modal-doc-title">
-    <div class="modal-dialog">
-      <div class="modal-top-bar">
-        <div class="modal-title-group">
-          <span class="modal-heading" id="modal-doc-title">VISUALIZAÇÃO DE DOCUMENTO</span>
-          <span class="modal-meta-path" id="modal-doc-path">pages/document.md</span>
+  <!-- Interactive Holographic Terminal Reader Modal -->
+  <div class="cyber-modal" id="cyber-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrapper">
+          <span class="modal-title" id="modal-doc-title">DOCUMENT TERMINAL</span>
+          <span class="modal-path" id="modal-doc-path">// protocol.md</span>
         </div>
-        <div class="modal-btn-group">
-          <button class="modal-close-trigger" id="modal-copy-btn">Copiar MD</button>
-          <a href="#" id="modal-raw-link" target="_blank" class="modal-close-trigger">Raw</a>
-          <button class="modal-close-trigger" id="modal-close-btn" aria-label="Fechar janela">[X] Fechar</button>
+        <div class="modal-controls">
+          <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
+          <a href="#" id="modal-raw-link" target="_blank" class="hud-btn">RAW</a>
+          <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
         </div>
       </div>
-      <div class="modal-scrollable-content" id="modal-body-content">
-        <!-- Markdown Streamed Here -->
+      <div class="modal-body" id="modal-body-content">
+        <!-- Markdown Streamed Here Dynamically -->
       </div>
     </div>
   </div>
 
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="site-container">
-      <div class="footer-columns">
-        <div>
-          <div class="footer-brand-title">DH101 — CRITICAL MAKING</div>
-          <p class="footer-bio">
-            Digital Humanities 101, Spring 2026. Investigação crítica sobre fabricação digital, agência maquínica, engenharia reversa e estética computacional.
-          </p>
-        </div>
-        <div>
-          <div class="footer-group-heading">DIRETRIZES & DOCUMENTOS</div>
-          <ul class="footer-link-list">
-            <li><a href="javascript:openEditorialDoc('pages/about.md', 'DOSSIÊ DO AUTOR')">Dossiê do Autor</a></li>
-            <li><a href="javascript:openEditorialDoc('pages/how-i-use-ai.md', 'POLÍTICA DE USO DE IA')">Política de Uso de IA</a></li>
-            <li><a href="javascript:openEditorialDoc('pages/accessibility.md', 'ACESSIBILIDADE')">Acessibilidade Digital</a></li>
-            <li><a href="javascript:openEditorialDoc('pages/sustainability.md', 'SUSTENTABILIDADE')">Sustentabilidade</a></li>
-            <li><a href="javascript:openEditorialDoc('pages/markdown-guide.md', 'GUIA MARKDOWN')">Guia Markdown</a></li>
-          </ul>
-        </div>
-        <div>
-          <div class="footer-group-heading">METADADOS & HOSPEDAGEM</div>
-          <p class="meta-text" style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.7;">
-            CURSO: DH101 (SPRING 2026)<br>
-            HOSPEDAGEM: GITHUB PAGES<br>
-            MOTOR: JEKYLL STATIC BUILD<br>
-            LICENÇA: MIT OPEN SOURCE
-          </p>
-        </div>
+  <!-- Cyber Footer -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-heading">DH101 // CRITICAL MAKING</div>
+        <p class="footer-text">
+          Digital Humanities 101 - Spring 2026. A speculative inquiry into fabrication, algorithmic agency, reverse engineering, and critical techno-resistance.
+        </p>
       </div>
       <div class="footer-col">
         <div class="footer-heading">CORE PROTOCOLS</div>
@@ -737,6 +701,19 @@ layout: null
           <li><a href="{{ site.baseurl }}/pages/markdown-guide.html">// Markdown Guide</a></li>
         </ul>
       </div>
+      <div class="footer-col">
+        <div class="footer-heading">CYBERNETIC TELEMETRY</div>
+        <p class="footer-text">
+          NODE: DH101-MAIN<br>
+          HOST: GITHUB PAGES // JEKYLL READY<br>
+          INTERFACE: CYBERPUNK HUD v2.6<br>
+          ENCRYPTION: 256-BIT QUANTUM
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 DH101 OPERATIVE. MIT LICENSE.</div>
+      <div>NEURAL INTERFACE: ACTIVE // SECURE</div>
     </div>
   </footer>
 
