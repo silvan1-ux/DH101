@@ -1,5 +1,5 @@
-> **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+# AI and Human Identity
 
-# Week 2 Reflection
+I don’t think AI can truly help us define what it means to be human because it lacks the one thing essential to humanity: the ability to actually feel. At its core, AI only holds records, data, and observations of human behavior, but having access to information about our experiences isn’t the same as living them. Knowing the definition of an emotion is fundamentally different from experiencing it, and because AI operates solely on processing rather than feeling, it can never genuinely grasp our essence.
 
-Reflect 2: Can AI help us define what it means to be human, or does it reduce us to patterns?
+The real danger lies in how we choose to interact with it over time. If we rely on AI to handle all our thinking, writing, and decision-making, we risk reducing ourselves to the very patterns it generates. By constantly turning to automated outputs instead of engaging with our own emotions and thoughts, we lose touch with our unique individuality. Ultimately, AI doesn’t define us, but if we get too comfortable letting it speak and act for us, we willingly flatten our own human experience into predictable data points.

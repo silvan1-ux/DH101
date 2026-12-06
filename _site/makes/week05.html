@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stuck at 100%: The Fully Charged Loop</title>
+  <meta name="description" content="Digital Humanities 101 Spring 2026 - Critical Making in the Age of AI">
+  
+  <!-- Cyberpunk Fonts & Stylesheet -->
+  <link rel="stylesheet" href="/DH101/assets/css/cyberpunk.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Ambient Cyber Particle Canvas -->
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <!-- CRT Scanlines Overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cyberpunk HUD Header -->
+  <header class="cyber-header">
+    <div class="header-inner">
+      <a href="/DH101/" class="brand-wrapper">
+        <span class="brand-glitch">DH101</span>
+        <span class="brand-badge">CYBERDECK v2.6</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">☰</button>
+
+      <nav class="cyber-nav" id="site-navigation" aria-label="Primary navigation">
+        <a href="/DH101/" class="nav-link">DECK</a>
+        <a href="/DH101/#protocols" class="nav-link">PROTOCOLS</a>
+        <a href="/DH101/#makes" class="nav-link">MAKES</a>
+        <a href="/DH101/#reflections" class="nav-link">REFLECTIONS</a>
+        <a href="/DH101/#ai-log" class="nav-link">AI LOG</a>
+        <a href="/DH101/accessibility.html" class="nav-link">ACCESSIBILITY</a>
+      </nav>
+
+      <div class="hud-controls">
+        <div class="hud-pill" id="hud-clock">2026.01.01 // 00:00:00 UTC</div>
+        <button class="hud-btn active" id="toggle-audio" title="Toggle Sound FX">
+          🔊 <span class="btn-label">AUDIO</span>
+        </button>
+        <button class="hud-btn active" id="toggle-scanlines" title="Toggle CRT Scanlines">
+          📺 <span class="btn-label">CRT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="cyber-container" id="main-content">
+    <div class="breadcrumbs">
+      <a href="/DH101/">TERMINAL_ROOT</a> // 
+      <span style="color: var(--neon-cyan);">makes/week05.md</span>
+    </div>
+
+    
+      
+      
+      
+      
+      <nav class="activity-page-nav" aria-label="Activity navigation">
+        <span>PROJECT RECORD // 11 PUBLISHED</span>
+        <a href="/DH101/makes/week04.html">&larr; Previous: Walking the Distance: The Road to Aparecida</a>
+        <a href="/DH101/makes/week06.html">Next: How the Machine Learns to Read &rarr;</a>
+      </nav>
+    
+
+    <article class="jekyll-content-frame">
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+
+      <div class="markdown-body">
+        <h1 id="stuck-at-100-the-fully-charged-loop">Stuck at 100%: The Fully Charged Loop</h1>
+
+<details>
+<summary>The artifact: Fully Charged</summary>
+
+<figure class="activity-figure">
+  <button class="lightbox-trigger" type="button" data-lightbox-src="/DH101/assets/img/fully-charged-battery-loop.gif" data-lightbox-alt="An animated battery charges from red at 0 percent through orange and yellow to green at 100 percent, displays FULLY CHARGED!, then loops back to the start." data-animation-src="/DH101/assets/img/fully-charged-battery-loop.gif" data-animation-poster="/DH101/assets/img/fully-charged-battery-poster.png" data-animation-target="fully-charged-animation">
+    <img id="fully-charged-animation" src="/DH101/assets/img/fully-charged-battery-loop.gif" alt="An animated battery charges from red at 0 percent through orange and yellow to green at 100 percent, displays FULLY CHARGED!, then loops back to the start." loading="lazy" />
+  </button>
+  <button class="activity-motion-toggle" type="button" data-animation-src="/DH101/assets/img/fully-charged-battery-loop.gif" data-animation-poster="/DH101/assets/img/fully-charged-battery-poster.png" data-animation-target="fully-charged-animation" aria-pressed="true">Pause animation</button>
+  <figcaption>The battery fills from 0% to 100%, changes from red to green, and begins the cycle again. The GIF contains 15 frames on a white background.</figcaption>
+</figure>
+</details>
+
+<details>
+<summary>Reflection</summary>
+
+<p>Creating this GIF made me think about how a very simple visual can communicate an idea through repetition. A battery charging is something I see regularly on computers and phones, so the image is immediately familiar. However, turning it into a repeating animation changes how I experience it. Instead of simply showing a battery at one moment, the GIF creates a cycle that keeps starting over.</p>
+
+<p>The color changes are also important to the meaning of the animation. Red represents a low battery, while the colors gradually move through orange and yellow until reaching green at 100 percent. The green battery and the words “FULLY CHARGED!” create a sense of completion, but the GIF does not actually stay completed. It starts charging again. This makes the loop itself an important part of the work.</p>
+
+<p>The simplicity of the GIF was intentional. I wanted to use a familiar digital symbol and change the way it is experienced through animation and repetition. The battery is normally a functional interface element that tells us how much power remains. In this GIF, it becomes something we repeatedly watch, turning a practical symbol into a visual loop.</p>
+
+<p>This project also helped me understand why repetition matters in GIF culture. The animation does not need a complicated story or many visual elements. The repeated movement is enough to create meaning. The viewer watches the battery reach completion and then immediately sees the process begin again, making the idea of an endless charging cycle the main focus.</p>
+
+<p>— Natan Silva</p>
+</details>
+
+<details>
+<summary>Process and AI attribution</summary>
+
+<p><strong>Tools:</strong> ChatGPT for concept development and GIF creation; Python/PIL for frame creation and GIF export.</p>
+<p><strong>AI role:</strong> ChatGPT helped develop the concept, plan the animation, and create its structure. The AI-generated artifact is a 15-frame battery-charging animation.</p>
+<p><strong>My contribution:</strong> I selected the charging sequence, color progression, percentage levels, timing, layout, and looping behavior.</p>
+</details>
+
+      </div>
+
+      <div style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed rgba(0, 240, 255, 0.2); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <a href="/DH101/" class="cyber-btn magenta">&larr; RETURN TO MISSION CONTROL</a>
+        <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">SYSTEM SECURE // TERMINAL ENCRYPTED</span>
+      </div>
+    </article>
+  </main>
+
+  <dialog class="image-lightbox" id="image-lightbox" aria-labelledby="image-lightbox-title">
+    <div class="lightbox-toolbar">
+      <h2 id="image-lightbox-title">Enlarged activity image</h2>
+      <button type="button" class="hud-btn lightbox-close" aria-label="Close enlarged image">CLOSE</button>
+    </div>
+    <img id="image-lightbox-image" src="" alt="The selected activity image appears here.">
+    <button class="activity-motion-toggle lightbox-motion-toggle" type="button" hidden>Pause animation</button>
+  </dialog>
+
+  <!-- Interactive Holographic Terminal Reader Modal -->
+  <div class="cyber-modal" id="cyber-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrapper">
+          <span class="modal-title" id="modal-doc-title">DOCUMENT TERMINAL</span>
+          <span class="modal-path" id="modal-doc-path">// protocol.md</span>
+        </div>
+        <div class="modal-controls">
+          <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
+          <a href="#" id="modal-raw-link" target="_blank" rel="noopener noreferrer" class="hud-btn">OPEN DOCUMENT IN NEW TAB</a>
+          <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Markdown Streamed Here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cyber Footer -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-heading">DH101 // CRITICAL MAKING</div>
+        <p class="footer-text">Digital Humanities 101 - Spring 2026. A speculative inquiry into fabrication, algorithmic agency, reverse engineering, and critical techno-resistance.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CORE DIRECTORIES</div>
+        <ul class="footer-links">
+          <li><a href="/DH101/pages/about.html">// About Me</a></li>
+          <li><a href="/DH101/pages/how-i-use-ai.html">// How I Use AI</a></li>
+          <li><a href="/DH101/accessibility.html">// Accessibility Statement</a></li>
+          <li><a href="/DH101/pages/sustainability.html">// Sustainability Statement</a></li>
+          <li><a href="/DH101/pages/markdown-guide.html">// Markdown Field Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CYBERNETIC TELEMETRY</div>
+        <p class="footer-text">SEC LEVEL: CLEARANCE 4<br>HOST: GITHUB PAGES // JEKYLL<br>STATUS: DEPLOYED & OPERATIONAL</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 DH101 OPERATIVE. MIT LICENSE.</div>
+      <div>NEURAL INTERFACE: ACTIVE</div>
+    </div>
+  </footer>
+
+  <!-- Cyberpunk Interactive Script -->
+  <script src="/DH101/assets/js/cyberpunk.js"></script>
+</body>
+</html>

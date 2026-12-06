@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Happens When a Bot Takes the Prompt?</title>
+  <meta name="description" content="Digital Humanities 101 Spring 2026 - Critical Making in the Age of AI">
+  
+  <!-- Cyberpunk Fonts & Stylesheet -->
+  <link rel="stylesheet" href="/DH101/assets/css/cyberpunk.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Ambient Cyber Particle Canvas -->
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <!-- CRT Scanlines Overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cyberpunk HUD Header -->
+  <header class="cyber-header">
+    <div class="header-inner">
+      <a href="/DH101/" class="brand-wrapper">
+        <span class="brand-glitch">DH101</span>
+        <span class="brand-badge">CYBERDECK v2.6</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">☰</button>
+
+      <nav class="cyber-nav" id="site-navigation" aria-label="Primary navigation">
+        <a href="/DH101/" class="nav-link">DECK</a>
+        <a href="/DH101/#protocols" class="nav-link">PROTOCOLS</a>
+        <a href="/DH101/#makes" class="nav-link">MAKES</a>
+        <a href="/DH101/#reflections" class="nav-link">REFLECTIONS</a>
+        <a href="/DH101/#ai-log" class="nav-link">AI LOG</a>
+        <a href="/DH101/accessibility.html" class="nav-link">ACCESSIBILITY</a>
+      </nav>
+
+      <div class="hud-controls">
+        <div class="hud-pill" id="hud-clock">2026.01.01 // 00:00:00 UTC</div>
+        <button class="hud-btn active" id="toggle-audio" title="Toggle Sound FX">
+          🔊 <span class="btn-label">AUDIO</span>
+        </button>
+        <button class="hud-btn active" id="toggle-scanlines" title="Toggle CRT Scanlines">
+          📺 <span class="btn-label">CRT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="cyber-container" id="main-content">
+    <div class="breadcrumbs">
+      <a href="/DH101/">TERMINAL_ROOT</a> // 
+      <span style="color: var(--neon-cyan);">makes/week09.md</span>
+    </div>
+
+    
+      
+      
+      
+      
+      <nav class="activity-page-nav" aria-label="Activity navigation">
+        <span>PROJECT RECORD // 11 PUBLISHED</span>
+        <a href="/DH101/makes/week08.html">&larr; Previous: Follow the Supply Chain</a>
+        <a href="/DH101/makes/week11.html">Next: Blood in the Algorithm &rarr;</a>
+      </nav>
+    
+
+    <article class="jekyll-content-frame">
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+
+      <div class="markdown-body">
+        <h1 id="what-happens-when-a-bot-takes-the-prompt">What Happens When a Bot Takes the Prompt?</h1>
+
+<details>
+<summary>Interactive artifact: startup pitch generator</summary>
+
+<p>This interactive version of my Tracery generator creates startup pitches from the same kinds of random choices used in my project. Generate one pitch at a time or run a batch, then compare coherent ideas, happy accidents, and broken grammar.</p>
+
+<div class="pitch-generator" data-pitch-generator="">
+  <div class="pitch-generator-controls">
+    <button type="button" class="card-btn" data-pitch-single="">Generate one pitch</button>
+    <button type="button" class="cyber-btn primary" data-pitch-batch="">Generate 20 pitches</button>
+  </div>
+
+  <div class="pitch-featured" aria-live="polite">
+    <p class="pitch-label">LATEST PITCH</p>
+    <p class="pitch-output" data-pitch-output="">Ghostverse is the Spotify for New York pigeons, powered by blockchain. Our investors are thrilled.</p>
+  </div>
+
+  <div class="pitch-history" data-pitch-history="" hidden="">
+    <h3>Generated batch</h3>
+    <ol data-pitch-list=""></ol>
+  </div>
+
+  <p class="pitch-status" data-pitch-status="" aria-live="polite">Ready to generate.</p>
+</div>
+</details>
+
+<details>
+<summary>The curated collection</summary>
+
+<p>I generated 60 pitches and selected 7. These are the outputs that felt surprising but coherent, emotionally funny, locally recognizable, or especially effective at exposing startup hype.</p>
+
+<ol class="curated-pitches">
+  <li><strong>Naphub</strong> — the Airbnb for sleep-deprived programmers, powered by blockchain. <em>Investors are still waiting for the product.</em><span>Why it worked: programmer culture plus a closing line that sounds like a real startup update.</span></li>
+  <li><strong>Ghostverse</strong> — the Spotify for New York pigeons, powered by blockchain. <em>Investors are thrilled.</em><span>Why it worked: absurd content delivered in a completely serious startup voice.</span></li>
+  <li><strong>Snackoo</strong> — a marketplace for excuses for anxious cows, with artificial intelligence and a dog as CEO. <em>Already raised $2 million.</em><span>Why it worked: a happy accident that unexpectedly became a mini-story.</span></li>
+  <li><strong>Zenverse</strong> — the Tinder for ghosts having a midlife crisis, powered by a very complicated spreadsheet. <em>Pre-revenue, but very optimistic.</em><span>Why it worked: emotional humor and a spreadsheet detail make the impossible claim feel almost real.</span></li>
+  <li><strong>Finoo</strong> — the LinkedIn for Denison freshmen, powered by augmented reality. <em>Pre-revenue, but very optimistic.</em><span>Why it worked: a piece of local campus humor that makes the project personal.</span></li>
+  <li><strong>Yeetstack</strong> — a hug subscription service for anxious cows, with artificial intelligence and zero employees. <em>A $1 billion valuation, no product yet.</em><span>Why it worked: maximum startup hype with almost nothing behind it.</span></li>
+  <li><strong>Petora</strong> — the Airbnb for Denison freshmen, powered by a very complicated spreadsheet. <em>A $40 million valuation, no product yet.</em><span>Why it worked: the most believable pitch in the set creates tension by being almost plausible.</span></li>
+</ol>
+</details>
+
+<details>
+<summary>Process and rejected outputs</summary>
+
+<p>I built the original generator in Tracery with 15 symbols, including <code>origin</code>, <code>pitch</code>, <code>company</code>, <code>product</code>, <code>target</code>, <code>tech</code>, <code>edge</code>, and <code>closer</code>. It combines one of two sentence structures:</p>
+
+<ul>
+  <li><strong>[Company]</strong> is the <strong>[famous startup]</strong> for <strong>[target]</strong>, powered by <strong>[tech]</strong>.</li>
+  <li>Meet <strong>[Company]</strong>: <strong>[product]</strong> for <strong>[target]</strong>, with <strong>[tech]</strong> and <strong>[edge]</strong>.</li>
+</ul>
+
+<p>Company names combine random prefixes such as Pet, Nap, and Zen with suffixes such as ly, ify, hub, stack, or verse. I controlled the vocabulary and the rule structure, but not the random combinations. The original grammar was suggested and drafted with Claude, an AI assistant; I pasted it into Tracery, tested it, fixed the editor, and generated 20 outputs at a time before numbering 60 results in a Google Doc.</p>
+
+<p><strong>Rejected examples:</strong> “three pizzas valuation” had a lowercase grammar bug, and double “for” phrases could make a sentence long and confusing. Outputs 7 and 8 were too similar because they both used Netflix for grandparents who invest in crypto. I rejected 53 outputs and kept 7 because the rejected outputs were repetitive or grammatically broken.</p>
+
+<p><strong>Grading the randomness:</strong> my selection criteria were surprise, coherence, humor, happy accidents, and the tension between a serious startup tone and absurd content.</p>
+</details>
+
+<details>
+<summary>Reflection and artist statement</summary>
+
+<p>When a machine can generate endlessly, creativity moves from making to choosing. Tracery produced 60 pitches in a few clicks, but reading all of them and deciding which ones were worth keeping required judgment. My decisions were small but meaningful: I chose startup culture as the topic, included personal references such as Denison freshmen and sleep-deprived programmers, and selected outputs that had both surprise and coherence.</p>
+
+<p>The best pitches work because the structure remains believable while the content becomes impossible. “Ghostverse is the Spotify for New York pigeons” gets its humor from that mismatch. A serious startup sentence is not usually read as comedy, but here the professional tone makes the ridiculous idea funnier.</p>
+
+<p>I rejected some outputs because a bug is only funny once. I also noticed that company names and structures kept repeating. That repetition showed me when to stop: 60 outputs were enough to reveal the pattern.</p>
+
+<p>Pure AI creativity would offer unlimited variation without deciding what matters. Pure human creativity would mean writing every pitch by hand. This project sits between the two: I wrote the rules and made the final choices, while the machine supplied combinations I would not have planned.</p>
+</details>
+
+<details>
+<summary>Attribution and source</summary>
+
+<p><strong>Tools used:</strong> Tracery, Claude, Google Docs, and JavaScript for this interactive version.</p>
+<p><strong>AI attribution:</strong> Claude suggested the concept and drafted the first version of the Tracery grammar. I tested the system, fixed its implementation, selected the vocabulary, controlled the grammar structure, generated 60 outputs, and chose and rejected the results.</p>
+<p><strong>Original project PDF:</strong> <a class="card-btn" href="/DH101/assets/pdfs/Make%2008_%20Startup%20Pitch%20Generator%20-%20All%2060%20Outputs.pdf" target="_blank" rel="noopener noreferrer">Open the complete Make 8 PDF</a></p>
+</details>
+
+      </div>
+
+      <div style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed rgba(0, 240, 255, 0.2); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <a href="/DH101/" class="cyber-btn magenta">&larr; RETURN TO MISSION CONTROL</a>
+        <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">SYSTEM SECURE // TERMINAL ENCRYPTED</span>
+      </div>
+    </article>
+  </main>
+
+  <dialog class="image-lightbox" id="image-lightbox" aria-labelledby="image-lightbox-title">
+    <div class="lightbox-toolbar">
+      <h2 id="image-lightbox-title">Enlarged activity image</h2>
+      <button type="button" class="hud-btn lightbox-close" aria-label="Close enlarged image">CLOSE</button>
+    </div>
+    <img id="image-lightbox-image" src="" alt="The selected activity image appears here.">
+    <button class="activity-motion-toggle lightbox-motion-toggle" type="button" hidden>Pause animation</button>
+  </dialog>
+
+  <!-- Interactive Holographic Terminal Reader Modal -->
+  <div class="cyber-modal" id="cyber-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrapper">
+          <span class="modal-title" id="modal-doc-title">DOCUMENT TERMINAL</span>
+          <span class="modal-path" id="modal-doc-path">// protocol.md</span>
+        </div>
+        <div class="modal-controls">
+          <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
+          <a href="#" id="modal-raw-link" target="_blank" rel="noopener noreferrer" class="hud-btn">OPEN DOCUMENT IN NEW TAB</a>
+          <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Markdown Streamed Here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cyber Footer -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-heading">DH101 // CRITICAL MAKING</div>
+        <p class="footer-text">Digital Humanities 101 - Spring 2026. A speculative inquiry into fabrication, algorithmic agency, reverse engineering, and critical techno-resistance.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CORE DIRECTORIES</div>
+        <ul class="footer-links">
+          <li><a href="/DH101/pages/about.html">// About Me</a></li>
+          <li><a href="/DH101/pages/how-i-use-ai.html">// How I Use AI</a></li>
+          <li><a href="/DH101/accessibility.html">// Accessibility Statement</a></li>
+          <li><a href="/DH101/pages/sustainability.html">// Sustainability Statement</a></li>
+          <li><a href="/DH101/pages/markdown-guide.html">// Markdown Field Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CYBERNETIC TELEMETRY</div>
+        <p class="footer-text">SEC LEVEL: CLEARANCE 4<br>HOST: GITHUB PAGES // JEKYLL<br>STATUS: DEPLOYED & OPERATIONAL</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 DH101 OPERATIVE. MIT LICENSE.</div>
+      <div>NEURAL INTERFACE: ACTIVE</div>
+    </div>
+  </footer>
+
+  <!-- Cyberpunk Interactive Script -->
+  <script src="/DH101/assets/js/cyberpunk.js"></script>
+</body>
+</html>

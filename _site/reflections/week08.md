@@ -1,0 +1,7 @@
+# Visible and Invisible AI Networks
+
+In AI networks, the most visible entities are large technology corporations such as OpenAI, Google, and NVIDIA and elite research institutions that occupy central nodes because of their access to capital, computing infrastructure, and policy influence. These actors dominate network diagrams because our data sources, such as academic citations, news coverage, and corporate partnerships, are inherently biased toward formal and institutional visibility.
+
+Conversely, the invisible elements in these networks are the foundational human labor and environmental infrastructures that sustain AI development. Data annotators, content moderators in the Global South, hardware assembly workers, and raw-material miners are rarely represented as distinct nodes. Similarly, the environmental costs, such as massive water consumption for data-center cooling and high electricity-grid demands, remain hidden behind clean corporate connections.
+
+Network visualization reveals power by showing central hubs, dependencies, and monopolistic bottlenecks across the industry. However, it also obscures power because visualizations are never neutral. By choosing what qualifies as a node or an edge, a network map decides whose contributions matter. Centering corporate leaders instead of data workers constructs a specific story where power appears natural and concentrated at the top, leaving the underlying human and material exploitation out of sight.

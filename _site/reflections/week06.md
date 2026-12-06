@@ -1,0 +1,7 @@
+# Machines Reading Literature
+
+Doing this assignment made me realize that using machines to read literature is a double-edged sword. On one hand, I gained a whole new way of seeing King’s speech. When I put the text into Voyant, seeing words like freedom and dream mapped out on a graph helped me spot the exact moment the speech shifts its rhythm. It gave me a clear, visual proof of cadence that I probably would have just felt intuitively rather than tracked line by line.
+
+On the other hand, the process felt remarkably cold. Voyant can tell me that freedom appears 19 times, but it has no idea why that word makes your skin crawl or why King’s delivery was so powerful. Even when I tried GPT to get a more literary take, it felt like reading a textbook written by someone who never actually listened to the speech. It gave me all the right terms: anaphora, metaphors, and tone shifts, but it felt synthetic. What I lost was my own organic process of wrestling with the text and making sense of it through my own perspective.
+
+I think these tools are useful for spotting structural details quickly, but if we let them do the actual reading for us, we lose the exact reason why we read literature in the first place.

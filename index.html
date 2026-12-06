@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,37 +9,28 @@
   <title>DH101 — Critical Making in the Age of AI | Research Archive & Portfolio</title>
   <meta name="description" content="Digital Humanities 101 Spring 2026. Portfólio acadêmico e arquivo de pesquisa crítica sobre fabricação digital, inteligência artificial e cultura computacional.">
   
-  <!-- Anti-Flash Theme Initializer -->
-  <script>
-    (function() {
-      const saved = localStorage.getItem('dh101_theme');
-      const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-      const theme = saved || (prefersLight ? 'light' : 'dark');
-      document.documentElement.setAttribute('data-theme', theme);
-    })();
-  </script>
-
-  <!-- Editorial Stylesheet -->
-  <link rel="stylesheet" href="assets/css/editorial.css">
+  <!-- Cyberpunk Theme Stylesheet -->
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/cyberpunk.css">
 </head>
 <body>
 
   <!-- Site Header -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="brand-title">
-        <span>DH101</span>
-        <span class="brand-edition">EDITION 2026</span>
+      <a href="{{ site.baseurl }}/" class="brand-wrapper">
+        <span class="brand-glitch">DH101</span>
+        <span class="brand-badge">CYBERDECK v2.6</span>
       </a>
 
       <button class="mobile-toggle-btn" aria-label="Abrir menu de navegação" aria-expanded="false">☰</button>
 
-      <nav class="nav-menu" aria-label="Navegação do site">
-        <a href="#hero" class="nav-link active">ÍNDICE</a>
-        <a href="#protocols" class="nav-link">PROTOCOLOS</a>
-        <a href="#makes" class="nav-link">MAKER ARCHIVE</a>
-        <a href="#reflections" class="nav-link">REFLEXÕES</a>
-        <a href="#ai-log" class="nav-link">REGISTRO IA</a>
+      <nav class="cyber-nav">
+        <a href="#deck" class="nav-link active">DECK</a>
+        <a href="#protocols" class="nav-link">PROTOCOLS</a>
+        <a href="#makes" class="nav-link">MAKES</a>
+        <a href="#reflections" class="nav-link">REFLECTIONS</a>
+        <a href="#ai-log" class="nav-link">AI LOG</a>
+        <a href="{{ site.baseurl }}/accessibility.html" class="nav-link">ACCESSIBILITY</a>
       </nav>
 
       <div class="header-actions">
@@ -74,13 +68,21 @@
             Investigação crítica e especulativa sobre as fronteiras entre a matéria física e o código generativo. Um arquivo semestral contendo artefatos de engenharia reversa, experimentos de fabricação, ensaios filosóficos e uma contabilidade ética da co-criação humano-máquina.
           </p>
 
-          <div class="hero-cta-row">
-            <a href="#makes" class="editorial-btn primary">Explorar Projetos Maker</a>
-            <a href="#reflections" class="editorial-btn">Reflexões Teóricas</a>
-            <button class="editorial-btn" onclick="openEditorialDoc('pages/about.md', 'DOSSIÊ DO AUTOR')">Dossiê do Autor</button>
-            <button class="editorial-btn" onclick="openEditorialDoc('pages/how-i-use-ai.md', 'POLÍTICA DE USO DE IA')">Política de IA</button>
-          </div>
-        </div>
+      <!-- Quick Action Buttons -->
+      <div class="cyber-btn-group">
+        <a href="#makes" class="cyber-btn primary">
+          <span>[+] BROWSE MAKER DISPATCHES</span>
+        </a>
+        <a href="#reflections" class="cyber-btn magenta">
+          <span>[*] NEURAL REFLECTIONS</span>
+        </a>
+        <button class="cyber-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">
+          <span>[?] OPERATIVE DOSSIER</span>
+        </button>
+        <button class="cyber-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'AI INTERACTION PROTOCOL')">
+          <span>[!] AI USE PROTOCOL</span>
+        </button>
+      </div>
 
         <div class="hero-stats-grid">
           <div class="stat-item">
@@ -137,9 +139,11 @@
             <h3 class="card-title">Dossiê do Autor</h3>
             <p class="card-summary">Trajetória acadêmica, interesses de pesquisa em Humanidades Digitais e motivações de estudo neste semestre.</p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('pages/about.md', 'DOSSIÊ DO AUTOR')">Ler no Leitor</button>
-            <a href="pages/about.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Operative Dossier</h3>
+          <p class="card-desc">Personal profile, background, academic trajectory, and critical research interests in Digital Humanities.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/pages/about.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AUTHOR DOSSIER</a>
           </div>
         </article>
 
@@ -153,9 +157,11 @@
             <h3 class="card-title">Política de Uso de IA</h3>
             <p class="card-summary">Princípios éticos, limites metodológicos e critérios de atribuição adotados na colaboração com modelos generativos.</p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('pages/how-i-use-ai.md', 'POLÍTICA DE USO DE IA')">Ler no Leitor</button>
-            <a href="pages/how-i-use-ai.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">How I Use AI</h3>
+          <p class="card-desc">Methodological framework, boundaries, ethical principles, and disclosure standards for human-machine co-creation.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'HOW I USE AI // PROTOCOL')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/pages/how-i-use-ai.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AI USE POLICY</a>
           </div>
         </article>
 
@@ -169,9 +175,10 @@
             <h3 class="card-title">Declaração de Acessibilidade</h3>
             <p class="card-summary">Diretrizes de design universal, contraste visual, semântica inclusiva e suporte a tecnologias assistivas.</p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('pages/accessibility.md', 'ACESSIBILIDADE DIGITAL')">Ler no Leitor</button>
-            <a href="pages/accessibility.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Accessibility Statement</h3>
+          <p class="card-desc">Universal design considerations, screen reader readiness, semantic hierarchy, color contrast, and inclusive computing.</p>
+          <div class="card-actions">
+            <a href="{{ site.baseurl }}/accessibility.html" class="card-btn" >READ ACCESSIBILITY STATEMENT</a>
           </div>
         </article>
 
@@ -185,9 +192,11 @@
             <h3 class="card-title">Sustentabilidade Digital</h3>
             <p class="card-summary">Análise crítica sobre a pegada de carbono, gastos energéticos de servidores e custos ecológicos da inteligência artificial.</p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('pages/sustainability.md', 'SUSTENTABILIDADE')">Ler no Leitor</button>
-            <a href="pages/sustainability.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Sustainability</h3>
+          <p class="card-desc">Ecological footprint analysis of digital infrastructure, carbon costs of compute, and minimalist hosting paradigms.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/sustainability.html', 'SUSTAINABILITY MANIFESTO')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/pages/sustainability.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW SUSTAINABILITY STATEMENT</a>
           </div>
         </article>
 
@@ -201,216 +210,206 @@
             <h3 class="card-title">Guia de Formatação Markdown</h3>
             <p class="card-summary">Manual de referência de boas práticas editoriais, links relativos, formatação de imagens e estruturação de ensaios.</p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('pages/markdown-guide.md', 'GUIA MARKDOWN')">Ler no Leitor</button>
-            <a href="pages/markdown-guide.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Markdown Field Guide</h3>
+          <p class="card-desc">Technical manual on structured typography, front matter, relative asset linkage, and weekly reflection formatting.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/markdown-guide.html', 'MARKDOWN FIELD GUIDE')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/pages/markdown-guide.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW MARKDOWN GUIDE</a>
           </div>
         </article>
       </div>
     </section>
 
     <!-- SECTION 2: MAKER DISPATCHES -->
-    <section class="content-section" id="makes">
-      <div class="section-lead-row">
-        <h2 class="section-heading">02 / Maker Dispatches</h2>
-        <span class="section-counter">12 PROJETOS DE FABRICAÇÃO</span>
+    <section id="makes" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title"><span style="color: var(--neon-cyan);">&gt;</span> MAKER DISPATCHES // FABRICATION</h2>
+        <span class="section-tag">// ACTIVITY INDEX</span>
+      </div>
+      <p class="card-desc">Browse published activities, filter by tag, follow the course timeline, and open each activity record.</p>
+      <a class="cyber-btn primary" href="{{ site.baseurl }}/makes/">OPEN THE MAKER DISPATCH INDEX</a>
+    </section>
+
+    {% comment %}The generated activity index replaces the archived static cards.{% endcomment %}{% comment %}
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-cyan);">&gt;</span> MAKER DISPATCHES // FABRICATION
+        </h2>
+        <span class="section-tag">// ARTIFACTS & EXPERIMENTS</span>
       </div>
 
-      <div class="editorial-grid">
-        <!-- Week 01 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 01 / 13</span>
-              <span class="tag-badge">ENGENHARIA REVERSA</span>
-            </div>
-            <h3 class="card-title">Semana 1: Reverse Engineering</h3>
-            <p class="card-summary">Desmontagem e análise crítica de sistemas técnicos, revelando lógicas mecânicas e camadas invisíveis de funcionamento.</p>
+      <div class="cyber-grid">
+        <!-- Project 01 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[01]</span>
+            <span class="card-status online">DEPLOYED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week01.md', 'SEMANA 1 // REVERSE ENGINEERING')">Ler no Leitor</button>
-            <a href="makes/week01.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Behind the Mirror: How DALL-E Makes an Image</h3>
+          <p class="card-desc">Deconstructing technical systems to inspect hidden architectures, mechanical logic, and physical-to-digital translations.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week01.html', 'BEHIND THE MIRROR')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week01.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 03 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 03 / 13</span>
-              <span class="tag-badge">IDENTIDADE</span>
-            </div>
-            <h3 class="card-title">Semana 3: Selfie & Identity</h3>
-            <p class="card-summary">Retratos algorítmicos, mediações biométricas e a construção da subjetividade mediada por sistemas de visão computacional.</p>
+        <!-- Project 02 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[02]</span>
+            <span class="card-status online">DEPLOYED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week03.md', 'SEMANA 3 // SELFIE & IDENTITY')">Ler no Leitor</button>
-            <a href="makes/week03.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Identity Under Two Filters</h3>
+          <p class="card-desc">Algorithmic portraiture, biometric representations, facial capture, and digital subjectivity.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week03.html', 'IDENTITY UNDER TWO FILTERS')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week03.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 04 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 04 / 13</span>
-              <span class="tag-badge">NARRATIVA</span>
-            </div>
-            <h3 class="card-title">Semana 4: Comic & Storytelling</h3>
-            <p class="card-summary">Narrativas visuais sequenciais, ritmo de quadrinhos e storytelling multilinear na era da síntese generativa.</p>
+        <!-- Project 03 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[03]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week04.md', 'SEMANA 4 // COMIC & STORYTELLING')">Ler no Leitor</button>
-            <a href="makes/week04.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Walking the Distance: The Road to Aparecida</h3>
+          <p class="card-desc">Visual sequential narratives, generative panel pacing, semiotics, and multilinear storytelling.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week04.html', 'THE ROAD TO APARECIDA')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week04.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 05 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 05 / 13</span>
-              <span class="tag-badge">REMIX</span>
-            </div>
-            <h3 class="card-title">Semana 5: GIF & Remix Culture</h3>
-            <p class="card-summary">A estética dos micro-loops, colagem contemporânea e apropriação cultural na circulação acelerada de imagens em rede.</p>
+        <!-- Project 04 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[04]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week05.md', 'SEMANA 5 // GIF & REMIX CULTURE')">Ler no Leitor</button>
-            <a href="makes/week05.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Stuck at 100%: The Fully Charged Loop</h3>
+          <p class="card-desc">Micro-looping aesthetics, kinetic memory, cultural appropriation, and transformative digital collage.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week05.md', 'FULLY CHARGED')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week05.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 06 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 06 / 13</span>
-              <span class="tag-badge">LEITURA DISTANTE</span>
-            </div>
-            <h3 class="card-title">Semana 6: Text & Distant Reading</h3>
-            <p class="card-summary">Linguística de corpus, mineração quantitativa de n-grams e leitura distante aplicada a grandes arquivos literários.</p>
+        <!-- Project 05 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[05]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week06.md', 'SEMANA 6 // TEXT & DISTANT READING')">Ler no Leitor</button>
-            <a href="makes/week06.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">How the Machine Learns to Read</h3>
+          <p class="card-desc">Corpus linguistics, statistical textual analysis, n-gram mining, and algorithmic literary critique.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week06.md', 'HOW MACHINES READ')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week06.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 07 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 07 / 13</span>
-              <span class="tag-badge">CARTOGRAFIA</span>
-            </div>
-            <h3 class="card-title">Semana 7: Mapping AI Worlds</h3>
-            <p class="card-summary">Mapeamento espacial das infraestruturas de dados, cabos submarinos, data centers e geografias de poder computacional.</p>
+        <!-- Project 06 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[06]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week07.md', 'SEMANA 7 // MAPPING AI WORLDS')">Ler no Leitor</button>
-            <a href="makes/week07.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">The Cloud Has a Hidden Geography</h3>
+          <p class="card-desc">Spatial representations of machine topologies, geopolitical compute clusters, and algorithmic cartography.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week07.md', 'HIDDEN INFRASTRUCTURE')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week07.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 08 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 08 / 13</span>
-              <span class="tag-badge">REDES</span>
-            </div>
-            <h3 class="card-title">Semana 8: Networks of Knowledge</h3>
-            <p class="card-summary">Topologia de redes, análise de grafos relacionais e distribuição de autoridade em sistemas de informação hiperconectados.</p>
+        <!-- Project 07 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[07]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week08.md', 'SEMANA 8 // NETWORKS OF KNOWLEDGE')">Ler no Leitor</button>
-            <a href="makes/week08.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Follow the Supply Chain</h3>
+          <p class="card-desc">Graph visualizations, power nodes, citation topology, and systemic information distribution.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week08.md', 'FOLLOW THE SUPPLY CHAIN')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week08.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 09 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 09 / 13</span>
-              <span class="tag-badge">AUTOMAÇÃO</span>
-            </div>
-            <h3 class="card-title">Semana 9: Bots & Generators</h3>
-            <p class="card-summary">Scripts autônomos, agentes conversacionais e a produção procedural de texto em plataformas de microblogging e chat.</p>
+        <!-- Project 08 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[08]</span>
+            <span class="card-status online">DEPLOYED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week09.md', 'SEMANA 9 // BOTS & GENERATORS')">Ler no Leitor</button>
-            <a href="makes/week09.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">What Happens When a Bot Takes the Prompt?</h3>
+          <p class="card-desc">Autonomous generative scripts, conversational agents, recursive state machines, and algorithmic dialogue.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week09.md', 'BOTS & GENERATORS')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week09.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 10 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 10 / 13</span>
-              <span class="tag-badge">LUDOLOGIA</span>
-            </div>
-            <h3 class="card-title">Semana 10: Games & Play</h3>
-            <p class="card-summary">Sistemas lúdicos, retórica procedural e o ato de jogar criticamente contra as regras e premissas do design de software.</p>
+        <!-- Project 09 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[09]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week10.md', 'SEMANA 10 // GAMES & PLAY')">Ler no Leitor</button>
-            <a href="makes/week10.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">When a Game Starts Teaching Us</h3>
+          <p class="card-desc">Ludic systems, rule-bound cybernetic feedback loops, procedural generation, and critical play mechanics.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week10.md', 'GAMES & PLAY')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week10.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 11 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 11 / 13</span>
-              <span class="tag-badge">TRABALHO</span>
-            </div>
-            <h3 class="card-title">Semana 11: AI & Labor</h3>
-            <p class="card-summary">O trabalho invisível de anotação de dados, microworkers de RLHF e as tensões econômicas na automação do conhecimento.</p>
+        <!-- Project 10 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[10]</span>
+            <span class="card-status online">DEPLOYED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week11.md', 'SEMANA 11 // AI & LABOR')">Ler no Leitor</button>
-            <a href="makes/week11.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Blood in the Algorithm</h3>
+          <p class="card-desc">Invisible mineral labor, cobalt extraction, data centers, and the physical costs behind the immaterial cloud.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week11.md', 'AI & LABOR')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week11.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 12 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 12 / 13</span>
-              <span class="tag-badge">ECOLOGIA</span>
-            </div>
-            <h3 class="card-title">Semana 12: AI & Ecology</h3>
-            <p class="card-summary">Consumo hídrico para resfriamento de data centers, emissões de CO₂ no treinamento de modelos e a materialidade da IA.</p>
+        <!-- Project 11 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[11]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week12.md', 'SEMANA 12 // AI & ECOLOGY')">Ler no Leitor</button>
-            <a href="makes/week12.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Who Pays for Intelligent Technology?</h3>
+          <p class="card-desc">Data center thermal loads, rare-earth mineral extraction, cooling water consumption, and green computing.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week12.md', 'AI & ECOLOGY')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week12.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
 
-        <!-- Week 13 -->
-        <article class="editorial-card" data-category="makes">
-          <div>
-            <div class="card-top">
-              <span class="card-index">SEM. 13 / 13</span>
-              <span class="tag-badge">FUTUROS</span>
-            </div>
-            <h3 class="card-title">Semana 13: Futures of AI & Humanity</h3>
-            <p class="card-summary">Design especulativo, horizontes pós-humanos e a redefinição do artesanato humano diante de máquinas auto-aprendizes.</p>
+        <!-- Project 12 -->
+        <div class="cyber-card" data-category="makes">
+          <div class="card-meta">
+            <span class="card-num">[12]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('makes/week13.md', 'SEMANA 13 // FUTURES OF AI')">Ler no Leitor</button>
-            <a href="makes/week13.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">What Comes After the AI Age?</h3>
+          <p class="card-desc">Speculative post-human design, cybernetic governance, cyborg identity, and the horizon of making.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('makes/week13.md', 'FUTURES OF AI')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/makes/week13.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN PROJECT</a>
           </div>
         </article>
       </div>
     </section>
 
+    {% endcomment %}
     <!-- SECTION 3: NEURAL REFLECTIONS -->
     <section class="content-section" id="reflections">
       <div class="section-lead-row">
@@ -418,253 +417,227 @@
         <span class="section-counter">13 ENSAIOS TEMÁTICOS</span>
       </div>
 
-      <div class="editorial-grid">
-        <!-- Reflection 1 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 01 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 01</h3>
-            <div class="reflection-prompt-quote">
-              "What counts as 'making' in the age of AI? What might be gained/lost when machines participate in making?"
-            </div>
-            <p class="card-summary">Análise ontológica sobre o significado do fazer artesanal versus a montagem algorítmica.</p>
+      <div class="cyber-grid">
+        <!-- Week 1 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 01]</span>
+            <span class="card-status core">LOGGED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week01.md', 'REFLEXÃO 01 // CRITICAL MAKING')">Ler Reflexão</button>
-            <a href="reflections/week01.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">What Counts as Making in the Age of AI?</h3>
+          <div class="reflection-prompt-box">
+            Making is no longer only about working directly with materials. It is about forming ideas, asking good questions, and choosing which results deserve to become the work.
           </div>
-        </article>
+          <p class="card-desc">AI increases the speed of exploration, but relying on it too completely risks generic work and weaker critical thinking.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week01.md', 'WHAT COUNTS AS MAKING IN THE AGE OF AI?')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week01.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 2 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 02 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 02</h3>
-            <div class="reflection-prompt-quote">
-              "Can AI help us define what it means to be human, or does it reduce us to patterns?"
-            </div>
-            <p class="card-summary">Reconhecimento de padrões, espelhos matemáticos e a especificidade da consciência humana.</p>
+        <!-- Week 2 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 02]</span>
+            <span class="card-status core">LOGGED</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week02.md', 'REFLEXÃO 02 // DEFINING HUMAN')">Ler Reflexão</button>
-            <a href="reflections/week02.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">AI and Human Identity</h3>
+          <div class="reflection-prompt-box">
+            AI cannot define humanity because it can process information about emotions without genuinely feeling or experiencing them.
           </div>
-        </article>
+          <p class="card-desc">The risk is not that AI defines us, but that repeated dependence may flatten our own unique experience into predictable patterns.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week02.md', 'AI AND HUMAN IDENTITY')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week02.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 3 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 03 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 03</h3>
-            <div class="reflection-prompt-quote">
-              "What does 'authenticity' mean when identity is co-constructed with AI?"
-            </div>
-            <p class="card-summary">Simulação do eu, personas geradas por filtros e a autenticidade na cultura das redes sociais.</p>
+        <!-- Week 3 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 03]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week03.md', 'REFLEXÃO 03 // AUTHENTICITY')">Ler Reflexão</button>
-            <a href="reflections/week03.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Authenticity and Identity with AI</h3>
+          <div class="reflection-prompt-box">
+            Authenticity means being true to my beliefs and keeping control over the final choices, even when AI contributes ideas or language.
           </div>
-        </article>
+          <p class="card-desc">Using AI does not remove authenticity when the tool remains under our direction and our choices are honest.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week03.md', 'AUTHENTICITY AND IDENTITY WITH AI')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week03.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 4 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 04 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 04</h3>
-            <div class="reflection-prompt-quote">
-              "Is AI a collaborator, tool, or plagiarist in storytelling?"
-            </div>
-            <p class="card-summary">Autoria, intertextualidade de modelos de linguagem e apropriação na escrita ficcional contemporânea.</p>
+        <!-- Week 4 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 04]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week04.md', 'REFLEXÃO 04 // STORYTELLING')">Ler Reflexão</button>
-            <a href="reflections/week04.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">AI as a Storytelling Collaborator</h3>
+          <div class="reflection-prompt-box">
+            AI can work as a collaborator by helping generate scenes and dialogue while the human writer provides the central idea and final judgment.
           </div>
-        </article>
+          <p class="card-desc">AI becomes plagiarism only when it is used to copy another person’s work instead of developing an original direction.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week04.md', 'AI AS A STORYTELLING COLLABORATOR')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week04.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 5 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 05 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 05</h3>
-            <div class="reflection-prompt-quote">
-              "How does AI alter authorship and remix culture? Who owns AI-made art?"
-            </div>
-            <p class="card-summary">Direitos autorais, bancos de treino raspados na web e o estatuto de propriedade em arte sintética.</p>
+        <!-- Week 5 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 05]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week05.md', 'REFLEXÃO 05 // REMIX & OWNERSHIP')">Ler Reflexão</button>
-            <a href="reflections/week05.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Authorship and Remix Culture</h3>
+          <div class="reflection-prompt-box">
+            AI-made art is a collaboration between human choices and generated content, with the artist directing the idea, prompt, selection, and final form.
           </div>
-        </article>
+          <p class="card-desc">Transparency about sources and changes is especially important in remix culture.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week05.md', 'AUTHORSHIP AND REMIX CULTURE')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week05.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 6 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 06 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 06</h3>
-            <div class="reflection-prompt-quote">
-              "What do we gain/lose when machines 'read' literature for us?"
-            </div>
-            <p class="card-summary">Macroanálise computacional versus leitura cerrada humanista e as perdas hermenêuticas do método.</p>
+        <!-- Week 6 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 06]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week06.md', 'REFLEXÃO 06 // DISTANT READING')">Ler Reflexão</button>
-            <a href="reflections/week06.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Machines Reading Literature</h3>
+          <div class="reflection-prompt-box">
+            Machine reading reveals structural patterns quickly, but it cannot experience why a word, voice, or passage has emotional force.
           </div>
-        </article>
+          <p class="card-desc">If machines replace the interpretive process itself, we may lose the reason we wrestle with literature.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week06.md', 'MACHINES READING LITERATURE')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week06.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 7 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 07 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 07</h3>
-            <div class="reflection-prompt-quote">
-              "How does AI reshape global geographies of power, labor, and environment?"
-            </div>
-            <p class="card-summary">Colonialismo de dados, assimetrias do Sul Global e o peso físico da nuvem corporativa.</p>
+        <!-- Week 7 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 07]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week07.md', 'REFLEXÃO 07 // GEOGRAPHIES OF POWER')">Ler Reflexão</button>
-            <a href="reflections/week07.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">AI, Power, Labor, and Environment</h3>
+          <div class="reflection-prompt-box">
+            AI reinforces global inequality: wealthy corporations control profits while communities in the Global South absorb mining, labor, water, and energy costs.
           </div>
-        </article>
+          <p class="card-desc">The cloud is a physical system supported by extraction and invisible workers.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week07.md', 'AI, POWER, LABOR, AND ENVIRONMENT')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week07.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 8 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 08 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 08</h3>
-            <div class="reflection-prompt-quote">
-              "Who is visible/invisible in AI networks? How does visualization reveal or obscure power?"
-            </div>
-            <p class="card-summary">Visualização crítica de dados, ilusão de objetividade neutra e visibilidade seletiva em grafos.</p>
+        <!-- Week 8 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 08]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week08.md', 'REFLEXÃO 08 // NETWORKS & POWER')">Ler Reflexão</button>
-            <a href="reflections/week08.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Visible and Invisible AI Networks</h3>
+          <div class="reflection-prompt-box">
+            Network maps make corporations and institutions visible while hiding data workers, miners, environmental costs, and other sustaining labor.
           </div>
-        </article>
+          <p class="card-desc">Visualizations reveal dependencies, but their choice of nodes and edges can also naturalize existing power.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week08.md', 'VISIBLE AND INVISIBLE AI NETWORKS')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week08.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 9 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 09 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 09</h3>
-            <div class="reflection-prompt-quote">
-              "What is creativity when AI can generate endlessly? Where is the human in generative work?"
-            </div>
-            <p class="card-summary">Curadoria crítica, intenção artística e o papel do discernimento humano em meio à abundância sintética.</p>
+        <!-- Week 9 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 09]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week09.md', 'REFLEXÃO 09 // CREATIVITY')">Ler Reflexão</button>
-            <a href="reflections/week09.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">Human Creativity in Generative Work</h3>
+          <div class="reflection-prompt-box">
+            When AI generates endlessly, creativity moves toward curation, intentionality, and judgment rather than producing every result directly.
           </div>
-        </article>
+          <p class="card-desc">The human remains the strategic director who sets boundaries and decides what meaningfully holds together.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week09.md', 'HUMAN CREATIVITY IN GENERATIVE WORK')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week09.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 10 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 10 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 10</h3>
-            <div class="reflection-prompt-quote">
-              "How does AI change our relationship to play, rules, and narrative?"
-            </div>
-            <p class="card-summary">Subversão de regras de software, agência lúdica e desvios deliberados em sistemas procedurais.</p>
+        <!-- Week 10 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 10]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week10.md', 'REFLEXÃO 10 // PLAY & RULES')">Ler Reflexão</button>
-            <a href="reflections/week10.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">AI, Play, Rules, and Narrative</h3>
+          <div class="reflection-prompt-box">
+            AI turns play into a conversation: fixed rules become constraints to negotiate, and narrative becomes a shared, emergent process.
           </div>
-        </article>
+          <p class="card-desc">The human role shifts toward curating unpredictable possibilities and deciding what feels meaningful.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week10.md', 'AI, PLAY, RULES, AND NARRATIVE')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week10.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 11 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 11 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 11</h3>
-            <div class="reflection-prompt-quote">
-              "Who does the invisible work of AI, and who profits from it?"
-            </div>
-            <p class="card-summary">A classe trabalhadora fantasma dos microdados, moderação de conteúdo e a economia política do silício.</p>
+        <!-- Week 11 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 11]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week11.md', 'REFLEXÃO 11 // INVISIBLE LABOR')">Ler Reflexão</button>
-            <a href="reflections/week11.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">The Invisible Work Behind AI</h3>
+          <div class="reflection-prompt-box">
+            Miners, data labelers, moderators, and maintenance workers sustain AI, while most profits and control flow upward to technology corporations.
           </div>
-        </article>
+          <p class="card-desc">Making this global labor visible is necessary before these systems can become accountable.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week11.md', 'THE INVISIBLE WORK BEHIND AI')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week11.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 12 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 12 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 12</h3>
-            <div class="reflection-prompt-quote">
-              "Is AI sustainable? What ecological trade-offs are we willing to accept?"
-            </div>
-            <p class="card-summary">Limites planetários, megawatt-horas por prompt e propostas de computação sustentável para as humanidades.</p>
+        <!-- Week 12 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 12]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week12.md', 'REFLEXÃO 12 // SUSTAINABILITY')">Ler Reflexão</button>
-            <a href="reflections/week12.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">AI and Ecology</h3>
+          <div class="reflection-prompt-box">
+            AI’s rapid growth is placing pressure on water supplies, electricity grids, minerals, and waste systems while much of that cost remains hidden behind the screen.
           </div>
-        </article>
+          <p class="card-desc">Ecological costs should be accepted only for critical uses, with transparency and renewable investment required.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week12.md', 'AI AND ECOLOGY')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week12.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
 
-        <!-- Reflection 13 -->
-        <article class="editorial-card" data-category="reflections">
-          <div>
-            <div class="card-top">
-              <span class="card-index">REF. 13 / 13</span>
-              <span class="tag-badge">ENSAIO</span>
-            </div>
-            <h3 class="card-title">Reflexão 13</h3>
-            <div class="reflection-prompt-quote">
-              "Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?"
-            </div>
-            <p class="card-summary">Imaginários sociotécnicos sobre o amanhã e o que as nossas distopias revelam sobre as fraturas do presente.</p>
+        <!-- Week 13 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 13]</span>
+            <span class="card-status standby">STANDBY</span>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('reflections/week13.md', 'REFLEXÃO 13 // FUTURES')">Ler Reflexão</button>
-            <a href="reflections/week13.md" class="card-link-btn ghost" target="_blank">Arquivo Raw</a>
+          <h3 class="card-title">In-Between AI Futures</h3>
+          <div class="reflection-prompt-box">
+            A dystopian AI future may arrive through ordinary conveniences that slowly connect privacy, housing, work, and behavioral judgment.
           </div>
-        </article>
+          <p class="card-desc">My speculative artifact asks what happens when caring language and automated decisions replace human accountability.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week13.md', 'IN-BETWEEN AI FUTURES')">READ IN TERMINAL</button>
+            <a href="{{ site.baseurl }}/reflections/week13.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -687,9 +660,13 @@
               Toda interação e auxílio fornecido por inteligência artificial ao longo da disciplina é registrado com rigor: prompts textuais exatos, saídas produzidas pelas ferramentas, intervenções humanas aceitas ou recusadas e a justificativa metodológica por trás de cada decisão.
             </p>
           </div>
-          <div class="card-action-bar">
-            <button class="card-link-btn" onclick="openEditorialDoc('ai-log/template-ai-log.md', 'TEMPLATE DE REGISTRO DE IA')">Abrir Template de Registro</button>
-            <a href="ai-log/template-ai-log.md" class="card-link-btn ghost" target="_blank">Ver Arquivo Raw</a>
+          <h3 class="card-title">Machine Attribution & Prompt Ledger</h3>
+          <p class="card-desc">
+            All algorithmic assistance across the course is logged systematically: capturing exact prompts, model outputs, what was accepted or rejected, and the human critical reasoning driving each decision.
+          </p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('ai-log/template-ai-log.md', 'AI SYNTHESIS LOG TEMPLATE')">INSPECT LOG TEMPLATE</button>
+            <a href="{{ site.baseurl }}/ai-log/template-ai-log.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN AI ATTRIBUTION LOG TEMPLATE</a>
           </div>
         </article>
       </div>
@@ -747,15 +724,20 @@
           </p>
         </div>
       </div>
-
-      <div class="footer-bottom-row">
-        <div>&copy; 2026 DH101 OPERATIVE. TODOS OS DIREITOS RESERVADOS.</div>
-        <div>PORTFÓLIO EDITORIAL & MINIMALISTA</div>
+      <div class="footer-col">
+        <div class="footer-heading">CORE PROTOCOLS</div>
+        <ul class="footer-links">
+          <li><a href="{{ site.baseurl }}/pages/about.html">// About Me</a></li>
+          <li><a href="{{ site.baseurl }}/pages/how-i-use-ai.html">// How I Use AI</a></li>
+          <li><a href="{{ site.baseurl }}/accessibility.html">// Accessibility Statement</a></li>
+          <li><a href="{{ site.baseurl }}/pages/sustainability.html">// Sustainability Statement</a></li>
+          <li><a href="{{ site.baseurl }}/pages/markdown-guide.html">// Markdown Guide</a></li>
+        </ul>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="assets/js/editorial.js"></script>
+  <!-- Cyberpunk Interactive Script Engine -->
+  <script src="{{ site.baseurl }}/assets/js/cyberpunk.js"></script>
 </body>
 </html>
