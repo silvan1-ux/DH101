@@ -1,5 +1,5 @@
-> **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+# AI, Play, Rules, and Narrative
 
-# Week 10 Reflection
+AI completely shifts my relationship to play, rules, and narrative by turning me from a passive player into an active collaborator. Traditionally, play meant mastering a game’s fixed boundaries and working strictly within set rules. With AI, rules feel more like fluid conversation points than rigid walls: I find myself constantly negotiating constraints through prompts and seeing how far the system can stretch.
 
-Reflect 10: How does AI change our relationship to play, rules, and narrative?
+This changes narrative from a linear, author-led experience into a dynamic, emergent one. Instead of just following a story written by someone else, I feel like a co-author guiding the direction in real time, balancing my own intent with the machine’s surprising outputs. For me, this shifts the core of creativity from pure execution to curation and judgment: my role is to filter an endless stream of possibilities into something truly meaningful. While AI makes play more unpredictable and expansive, it also constantly makes me question how much of the final experience is genuinely mine.

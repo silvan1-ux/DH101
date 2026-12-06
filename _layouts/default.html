@@ -33,6 +33,7 @@
         <a href="{{ site.baseurl }}/#makes" class="nav-link">MAKES</a>
         <a href="{{ site.baseurl }}/#reflections" class="nav-link">REFLECTIONS</a>
         <a href="{{ site.baseurl }}/#ai-log" class="nav-link">AI LOG</a>
+        <a href="{{ site.baseurl }}/accessibility.html" class="nav-link">ACCESSIBILITY</a>
       </nav>
 
       <div class="hud-controls">
@@ -66,7 +67,7 @@
         {% endif %}
       {% endfor %}
       <nav class="activity-page-nav" aria-label="Activity navigation">
-        <span>ACTIVITY {{ page.week }} // {{ activity_pages.size }} PUBLISHED</span>
+        <span>PROJECT RECORD // {{ activity_pages.size }} PUBLISHED</span>
         {% if previous_activity != "" %}<a href="{{ site.baseurl }}{{ previous_activity.url }}">&larr; Previous: {{ previous_activity.title }}</a>{% endif %}
         {% if next_activity != "" %}<a href="{{ site.baseurl }}{{ next_activity.url }}">Next: {{ next_activity.title }} &rarr;</a>{% endif %}
       </nav>
@@ -108,7 +109,7 @@
         </div>
         <div class="modal-controls">
           <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
-          <a href="#" id="modal-raw-link" target="_blank" class="hud-btn">RAW</a>
+          <a href="#" id="modal-raw-link" target="_blank" rel="noopener noreferrer" class="hud-btn">OPEN DOCUMENT IN NEW TAB</a>
           <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
         </div>
       </div>
@@ -130,7 +131,7 @@
         <ul class="footer-links">
           <li><a href="{{ site.baseurl }}/pages/about.html">// About Me</a></li>
           <li><a href="{{ site.baseurl }}/pages/how-i-use-ai.html">// How I Use AI</a></li>
-          <li><a href="{{ site.baseurl }}/pages/accessibility.html">// Accessibility Audit</a></li>
+          <li><a href="{{ site.baseurl }}/accessibility.html">// Accessibility Statement</a></li>
           <li><a href="{{ site.baseurl }}/pages/sustainability.html">// Sustainability Statement</a></li>
           <li><a href="{{ site.baseurl }}/pages/markdown-guide.html">// Markdown Field Guide</a></li>
         </ul>
@@ -150,4 +151,3 @@
   <script src="{{ site.baseurl }}/assets/js/cyberpunk.js"></script>
 </body>
 </html>
-

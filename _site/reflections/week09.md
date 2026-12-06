@@ -1,0 +1,5 @@
+# Human Creativity in Generative Work
+
+When AI can generate endless options, creativity shifts from mere output generation to curation, intentionality, and critical judgment. Infinite automated variation has no inherent value on its own; the real creative work lies in identifying what actually holds meaning, filtering out the noise, and giving the project a clear purpose. In generative work, the human functions as the strategic director and conceptual anchor, setting the vision and establishing the boundaries that keep the work cohesive.
+
+In my experience building the bot, the process was a balance between setting structured parameters and allowing for machine flexibility. I maintained overall control over the bot’s direction, rules, and system instructions, even though I could not predict every specific line it produced. While the AI expanded the possibilities, human judgment remained indispensable to steer the tool and decide which outputs were ultimately worth keeping.

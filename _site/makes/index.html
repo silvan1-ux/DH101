@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maker Dispatches // Activity Index</title>
+  <meta name="description" content="DH 101 weekly making activities, projects, and source status.">
+  
+  <!-- Cyberpunk Fonts & Stylesheet -->
+  <link rel="stylesheet" href="/DH101/assets/css/cyberpunk.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Ambient Cyber Particle Canvas -->
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+  <!-- CRT Scanlines Overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cyberpunk HUD Header -->
+  <header class="cyber-header">
+    <div class="header-inner">
+      <a href="/DH101/" class="brand-wrapper">
+        <span class="brand-glitch">DH101</span>
+        <span class="brand-badge">CYBERDECK v2.6</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">☰</button>
+
+      <nav class="cyber-nav" id="site-navigation" aria-label="Primary navigation">
+        <a href="/DH101/" class="nav-link">DECK</a>
+        <a href="/DH101/#protocols" class="nav-link">PROTOCOLS</a>
+        <a href="/DH101/#makes" class="nav-link">MAKES</a>
+        <a href="/DH101/#reflections" class="nav-link">REFLECTIONS</a>
+        <a href="/DH101/#ai-log" class="nav-link">AI LOG</a>
+        <a href="/DH101/accessibility.html" class="nav-link">ACCESSIBILITY</a>
+      </nav>
+
+      <div class="hud-controls">
+        <div class="hud-pill" id="hud-clock">2026.01.01 // 00:00:00 UTC</div>
+        <button class="hud-btn active" id="toggle-audio" title="Toggle Sound FX">
+          🔊 <span class="btn-label">AUDIO</span>
+        </button>
+        <button class="hud-btn active" id="toggle-scanlines" title="Toggle CRT Scanlines">
+          📺 <span class="btn-label">CRT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="cyber-container" id="main-content">
+    <div class="breadcrumbs">
+      <a href="/DH101/">TERMINAL_ROOT</a> // 
+      <span style="color: var(--neon-cyan);">makes/index.html</span>
+    </div>
+
+    
+
+    <article class="jekyll-content-frame">
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+
+      <div class="markdown-body">
+        <section class="activity-index" aria-labelledby="activity-index-title">
+  <div class="breadcrumbs"><a href="/DH101/">MISSION CONTROL</a> // MAKER DISPATCHES</div>
+  <p class="activity-kicker">DH 101 // COURSE PROGRESS</p>
+  <h1 id="activity-index-title">MAKER DISPATCHES</h1>
+  <p class="activity-intro">Weekly activities, artifacts, and source status.</p>
+
+  
+  <nav class="activity-timeline" aria-label="Course activity timeline">
+    <ol>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week01.html" aria-label="Behind the Mirror: How DALL-E Makes an Image">1</a>
+          
+        </li>
+      
+        
+        <li class="timeline-none">
+          
+            <span aria-label="No project for this course period">—</span>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week03.html" aria-label="Identity Under Two Filters">2</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week04.html" aria-label="Walking the Distance: The Road to Aparecida">3</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week05.html" aria-label="Stuck at 100%: The Fully Charged Loop">4</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week06.html" aria-label="How the Machine Learns to Read">5</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week07.html" aria-label="The Cloud Has a Hidden Geography">6</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week08.html" aria-label="Follow the Supply Chain">7</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week09.html" aria-label="What Happens When a Bot Takes the Prompt?">8</a>
+          
+        </li>
+      
+        
+        <li class="timeline-missing">
+          
+            <a href="#week-10" aria-label="Project 9: source needed">9</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week11.html" aria-label="Blood in the Algorithm">10</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week12.html" aria-label="The 552-Ton Cloud">11</a>
+          
+        </li>
+      
+        
+        <li class="timeline-complete">
+          
+            <a href="/DH101/makes/week13.html" aria-label="Smart Home 2041: For Your Wellbeing">12</a>
+          
+        </li>
+      
+    </ol>
+    <p class="timeline-legend"><span>Published project</span><span>Website project</span><span>Source needed</span></p>
+  </nav>
+
+  <div class="activity-controls">
+    <label class="activity-search-label" for="activity-search">Search activities</label>
+    <input id="activity-search" class="search-input" type="search" placeholder="Search title, summary, or tag">
+    <div class="activity-tag-filters" role="group" aria-label="Filter activities by tag">
+      <button class="filter-btn active" type="button" data-activity-tag="all" aria-pressed="true">All tags</button>
+      
+      
+      
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI collaboration" aria-pressed="false">AI collaboration</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI futures" aria-pressed="false">AI futures</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI image generation" aria-pressed="false">AI image generation</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI infrastructure" aria-pressed="false">AI infrastructure</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI labor" aria-pressed="false">AI labor</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI supply chain" aria-pressed="false">AI supply chain</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="AI sustainability" aria-pressed="false">AI sustainability</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="ChatGPT" aria-pressed="false">ChatGPT</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="DALL-E" aria-pressed="false">DALL-E</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="DALL-E 3" aria-pressed="false">DALL-E 3</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="GIF" aria-pressed="false">GIF</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="Kumu" aria-pressed="false">Kumu</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="Martin Luther King Jr." aria-pressed="false">Martin Luther King Jr.</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="Tracery" aria-pressed="false">Tracery</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="Voyant Tools" aria-pressed="false">Voyant Tools</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="animation" aria-pressed="false">animation</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="authorship" aria-pressed="false">authorship</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="carbon emissions" aria-pressed="false">carbon emissions</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="cobalt" aria-pressed="false">cobalt</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="comic" aria-pressed="false">comic</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="counter-mapping" aria-pressed="false">counter-mapping</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="counter-narrative" aria-pressed="false">counter-narrative</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="creative coding" aria-pressed="false">creative coding</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="curation" aria-pressed="false">curation</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="data centers" aria-pressed="false">data centers</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="design fiction" aria-pressed="false">design fiction</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="distant reading" aria-pressed="false">distant reading</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="environment" aria-pressed="false">environment</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="ethics" aria-pressed="false">ethics</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="extraction" aria-pressed="false">extraction</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="faith" aria-pressed="false">faith</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="generator" aria-pressed="false">generator</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="housing" aria-pressed="false">housing</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="identity" aria-pressed="false">identity</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="labor" aria-pressed="false">labor</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="lithium" aria-pressed="false">lithium</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="network analysis" aria-pressed="false">network analysis</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="pilgrimage" aria-pressed="false">pilgrimage</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="power" aria-pressed="false">power</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="remix culture" aria-pressed="false">remix culture</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="repetition" aria-pressed="false">repetition</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="reverse engineering" aria-pressed="false">reverse engineering</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="self-portrait" aria-pressed="false">self-portrait</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="smart homes" aria-pressed="false">smart homes</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="startup culture" aria-pressed="false">startup culture</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="storytelling" aria-pressed="false">storytelling</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="supply chains" aria-pressed="false">supply chains</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="surveillance" aria-pressed="false">surveillance</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="text analysis" aria-pressed="false">text analysis</button>
+      
+        <button class="filter-btn" type="button" data-activity-tag="visualization" aria-pressed="false">visualization</button>
+      
+    </div>
+  </div>
+
+  <p id="activity-result-count" class="activity-result-count" aria-live="polite"></p>
+  <div class="activity-card-grid" id="activity-card-grid">
+    
+      
+      <article class="activity-card " id="week-1" data-activity-card data-tags="reverse engineering|dall-e 3|authorship" data-search="behind the mirror: how dall-e makes an image a reverse-engineering analysis of dall-e 3, its data, systems, human decisions, and conversational design.">
+        <p class="activity-card-meta">
+          <span>PROJECT 1</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week01.html">Behind the Mirror: How DALL-E Makes an Image</a></h2>
+          <p>A reverse-engineering analysis of DALL-E 3, its data, systems, human decisions, and conversational design.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>reverse engineering</li><li>DALL-E 3</li><li>authorship</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week01.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card activity-card-placeholder" id="week-2" data-activity-card data-tags="" data-search="week 2 source pdf missing">
+        <p class="activity-card-meta">
+          <span>WEBSITE PROJECT</span>
+        </p>
+        
+          <h2>Building the website</h2>
+          <p>This part of the semester was dedicated to designing and developing my digital portfolio.</p>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-3" data-activity-card data-tags="ai image generation|identity|self-portrait|dall-e" data-search="identity under two filters two ai-generated versions of my selfie explore how anime and 1980s visual styles reshape identity.">
+        <p class="activity-card-meta">
+          <span>PROJECT 2</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week03.html">Identity Under Two Filters</a></h2>
+          <p>Two AI-generated versions of my selfie explore how anime and 1980s visual styles reshape identity.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>AI image generation</li><li>identity</li><li>self-portrait</li><li>DALL-E</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week03.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-4" data-activity-card data-tags="comic|storytelling|pilgrimage|faith|ai collaboration" data-search="walking the distance: the road to aparecida a six-panel comic tells how my pilgrimage to aparecida became a journey of faith, strength, and gratitude.">
+        <p class="activity-card-meta">
+          <span>PROJECT 3</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week04.html">Walking the Distance: The Road to Aparecida</a></h2>
+          <p>A six-panel comic tells how my pilgrimage to Aparecida became a journey of faith, strength, and gratitude.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>comic</li><li>storytelling</li><li>pilgrimage</li><li>faith</li><li>AI collaboration</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week04.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-5" data-activity-card data-tags="gif|remix culture|animation|repetition" data-search="stuck at 100%: the fully charged loop a looping battery animation turns a familiar charging symbol into a repeated cycle from empty to full and back again.">
+        <p class="activity-card-meta">
+          <span>PROJECT 4</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week05.html">Stuck at 100%: The Fully Charged Loop</a></h2>
+          <p>A looping battery animation turns a familiar charging symbol into a repeated cycle from empty to full and back again.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>GIF</li><li>remix culture</li><li>animation</li><li>repetition</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week05.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-6" data-activity-card data-tags="distant reading|voyant tools|text analysis|martin luther king jr.|chatgpt" data-search="how the machine learns to read i compare voyant&#39;s word-frequency and trend visualizations with gpt&#39;s rhetorical reading of martin luther king jr.&#39;s &#39;i have a dream&#39; speech.">
+        <p class="activity-card-meta">
+          <span>PROJECT 5</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week06.html">How the Machine Learns to Read</a></h2>
+          <p>I compare Voyant's word-frequency and trend visualizations with GPT's rhetorical reading of Martin Luther King Jr.'s 'I Have a Dream' speech.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>distant reading</li><li>Voyant Tools</li><li>text analysis</li><li>Martin Luther King Jr.</li><li>ChatGPT</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week06.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-7" data-activity-card data-tags="counter-mapping|ai infrastructure|data centers|labor|extraction|environment" data-search="the cloud has a hidden geography an interactive map traces the corporate, energy, labor, and extraction networks behind ai&#39;s supposedly immaterial cloud.">
+        <p class="activity-card-meta">
+          <span>PROJECT 6</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week07.html">The Cloud Has a Hidden Geography</a></h2>
+          <p>An interactive map traces the corporate, energy, labor, and extraction networks behind AI's supposedly immaterial cloud.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>counter-mapping</li><li>AI infrastructure</li><li>data centers</li><li>labor</li><li>extraction</li><li>environment</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week07.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-8" data-activity-card data-tags="network analysis|ai supply chain|power|labor|extraction|kumu" data-search="follow the supply chain a 29-node network traces materials, manufacturers, infrastructure, and ai companies to show supply-chain chokepoints and hidden dependencies.">
+        <p class="activity-card-meta">
+          <span>PROJECT 7</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week08.html">Follow the Supply Chain</a></h2>
+          <p>A 29-node network traces materials, manufacturers, infrastructure, and AI companies to show supply-chain chokepoints and hidden dependencies.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>network analysis</li><li>AI supply chain</li><li>power</li><li>labor</li><li>extraction</li><li>Kumu</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week08.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-9" data-activity-card data-tags="generator|tracery|creative coding|curation|startup culture" data-search="what happens when a bot takes the prompt? a rule-based pitch generator turns serious startup language into absurd combinations, then asks the visitor to curate the results.">
+        <p class="activity-card-meta">
+          <span>PROJECT 8</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week09.html">What Happens When a Bot Takes the Prompt?</a></h2>
+          <p>A rule-based pitch generator turns serious startup language into absurd combinations, then asks the visitor to curate the results.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>generator</li><li>Tracery</li><li>creative coding</li><li>curation</li><li>startup culture</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week09.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card activity-card-placeholder" id="week-10" data-activity-card data-tags="" data-search="week 10 source pdf missing">
+        <p class="activity-card-meta">
+          <span>SOURCE NEEDED</span>
+        </p>
+        
+          <!-- TODO: Add this activity only after its matching source PDF is available. -->
+          
+          <h2>Project 9</h2>
+          <p>No matching activity PDF was found in <code>assets/pdfs/</code>. This activity has not been filled in.</p>
+          
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-11" data-activity-card data-tags="ai labor|cobalt|lithium|supply chains|extraction|counter-narrative" data-search="blood in the algorithm a digital zine traces the mineral extraction and invisible labor that sustain ai hardware and challenges the myth of the immaterial cloud.">
+        <p class="activity-card-meta">
+          <span>PROJECT 10</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week11.html">Blood in the Algorithm</a></h2>
+          <p>A digital zine traces the mineral extraction and invisible labor that sustain AI hardware and challenges the myth of the immaterial cloud.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>AI labor</li><li>cobalt</li><li>lithium</li><li>supply chains</li><li>extraction</li><li>counter-narrative</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week11.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-12" data-activity-card data-tags="ai sustainability|carbon emissions|data centers|visualization|ethics" data-search="the 552-ton cloud an interactive visualization makes the carbon cost of training and using ai visible through flights, households, trees, and 552 tons of carbon.">
+        <p class="activity-card-meta">
+          <span>PROJECT 11</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week12.html">The 552-Ton Cloud</a></h2>
+          <p>An interactive visualization makes the carbon cost of training and using AI visible through flights, households, trees, and 552 tons of carbon.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>AI sustainability</li><li>carbon emissions</li><li>data centers</li><li>visualization</li><li>ethics</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week12.html">Open activity</a>
+        
+      </article>
+    
+      
+      <article class="activity-card " id="week-13" data-activity-card data-tags="ai futures|smart homes|surveillance|housing|design fiction" data-search="smart home 2041: for your wellbeing a fictional 2041 eviction notice explores how caring language, automated scoring, and smart-home surveillance can turn convenience into housing control.">
+        <p class="activity-card-meta">
+          <span>PROJECT 12</span>
+        </p>
+        
+          <h2><a href="/DH101/makes/week13.html">Smart Home 2041: For Your Wellbeing</a></h2>
+          <p>A fictional 2041 eviction notice explores how caring language, automated scoring, and smart-home surveillance can turn convenience into housing control.</p>
+          <ul class="activity-card-tags" aria-label="Activity tags">
+            <li>AI futures</li><li>smart homes</li><li>surveillance</li><li>housing</li><li>design fiction</li>
+          </ul>
+          <a class="card-btn" href="/DH101/makes/week13.html">Open activity</a>
+        
+      </article>
+    
+  </div>
+</section>
+
+      </div>
+
+      <div style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed rgba(0, 240, 255, 0.2); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <a href="/DH101/" class="cyber-btn magenta">&larr; RETURN TO MISSION CONTROL</a>
+        <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">SYSTEM SECURE // TERMINAL ENCRYPTED</span>
+      </div>
+    </article>
+  </main>
+
+  <dialog class="image-lightbox" id="image-lightbox" aria-labelledby="image-lightbox-title">
+    <div class="lightbox-toolbar">
+      <h2 id="image-lightbox-title">Enlarged activity image</h2>
+      <button type="button" class="hud-btn lightbox-close" aria-label="Close enlarged image">CLOSE</button>
+    </div>
+    <img id="image-lightbox-image" src="" alt="The selected activity image appears here.">
+    <button class="activity-motion-toggle lightbox-motion-toggle" type="button" hidden>Pause animation</button>
+  </dialog>
+
+  <!-- Interactive Holographic Terminal Reader Modal -->
+  <div class="cyber-modal" id="cyber-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrapper">
+          <span class="modal-title" id="modal-doc-title">DOCUMENT TERMINAL</span>
+          <span class="modal-path" id="modal-doc-path">// protocol.md</span>
+        </div>
+        <div class="modal-controls">
+          <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
+          <a href="#" id="modal-raw-link" target="_blank" rel="noopener noreferrer" class="hud-btn">OPEN DOCUMENT IN NEW TAB</a>
+          <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Markdown Streamed Here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cyber Footer -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-heading">DH101 // CRITICAL MAKING</div>
+        <p class="footer-text">Digital Humanities 101 - Spring 2026. A speculative inquiry into fabrication, algorithmic agency, reverse engineering, and critical techno-resistance.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CORE DIRECTORIES</div>
+        <ul class="footer-links">
+          <li><a href="/DH101/pages/about.html">// About Me</a></li>
+          <li><a href="/DH101/pages/how-i-use-ai.html">// How I Use AI</a></li>
+          <li><a href="/DH101/accessibility.html">// Accessibility Statement</a></li>
+          <li><a href="/DH101/pages/sustainability.html">// Sustainability Statement</a></li>
+          <li><a href="/DH101/pages/markdown-guide.html">// Markdown Field Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CYBERNETIC TELEMETRY</div>
+        <p class="footer-text">SEC LEVEL: CLEARANCE 4<br>HOST: GITHUB PAGES // JEKYLL<br>STATUS: DEPLOYED & OPERATIONAL</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 DH101 OPERATIVE. MIT LICENSE.</div>
+      <div>NEURAL INTERFACE: ACTIVE</div>
+    </div>
+  </footer>
+
+  <!-- Cyberpunk Interactive Script -->
+  <script src="/DH101/assets/js/cyberpunk.js"></script>
+</body>
+</html>

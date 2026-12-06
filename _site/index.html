@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DH101 // CRITICAL MAKING CYBERDECK</title>
+  <meta name="description" content="Digital Humanities 101 - Spring 2026 Critical Making in the Age of AI Research Terminal & Portfolio">
+  
+  <!-- Cyberpunk Theme Stylesheet -->
+  <link rel="stylesheet" href="/DH101/assets/css/cyberpunk.css">
+</head>
+<body>
+  <!-- Ambient Cyber Particle Canvas -->
+  <canvas id="cyber-canvas"></canvas>
+
+  <!-- CRT Scanlines Overlay -->
+  <div class="scanlines"></div>
+
+  <!-- Cyberpunk HUD Header -->
+  <header class="cyber-header">
+    <div class="header-inner">
+      <a href="/DH101/" class="brand-wrapper">
+        <span class="brand-glitch">DH101</span>
+        <span class="brand-badge">CYBERDECK v2.6</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+
+      <nav class="cyber-nav">
+        <a href="#deck" class="nav-link active">DECK</a>
+        <a href="#protocols" class="nav-link">PROTOCOLS</a>
+        <a href="#makes" class="nav-link">MAKES</a>
+        <a href="#reflections" class="nav-link">REFLECTIONS</a>
+        <a href="#ai-log" class="nav-link">AI LOG</a>
+        <a href="/DH101/accessibility.html" class="nav-link">ACCESSIBILITY</a>
+      </nav>
+
+      <div class="hud-controls">
+        <div class="hud-pill" id="hud-clock">2026.01.01 // 00:00:00 UTC</div>
+        <button class="hud-btn active" id="toggle-audio" title="Toggle Sound FX">
+          🔊 <span class="btn-label">AUDIO</span>
+        </button>
+        <button class="hud-btn active" id="toggle-scanlines" title="Toggle CRT Scanlines">
+          📺 <span class="btn-label">CRT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Cyberdeck Container -->
+  <main class="cyber-container" id="deck">
+
+    <!-- Hero Mission Control -->
+    <section class="cyber-hero">
+      <div class="hero-corner tl"></div>
+      <div class="hero-corner tr"></div>
+      <div class="hero-corner bl"></div>
+      <div class="hero-corner br"></div>
+
+      <div class="hero-subtitle">
+        <span class="pulse-dot"></span>
+        <span>NODE: DH101 // OPERATIVE INTERFACE ACTIVE</span>
+      </div>
+
+      <h1 class="hero-title">
+        CRITICAL MAKING <span class="accent">//</span> IN THE AGE OF <span class="accent-pink">AI</span>
+      </h1>
+
+      <div class="hero-dispatch">
+        <p>
+          [SYSTEM DISPATCH 2026]: Speculative inquiries into digital fabrication, algorithmic agency, reverse engineering, and techno-cultural resistance. Documenting weekly physical/computational artifacts, neural reflections, and ethical human-machine co-creation across the semester matrix.
+          <span class="typed-cursor">_</span>
+        </p>
+      </div>
+
+      <!-- Quick Action Buttons -->
+      <div class="cyber-btn-group">
+        <a href="#makes" class="cyber-btn primary">
+          <span>[+] BROWSE MAKER DISPATCHES</span>
+        </a>
+        <a href="#reflections" class="cyber-btn magenta">
+          <span>[*] NEURAL REFLECTIONS</span>
+        </a>
+        <button class="cyber-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">
+          <span>[?] OPERATIVE DOSSIER</span>
+        </button>
+        <button class="cyber-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'AI INTERACTION PROTOCOL')">
+          <span>[!] AI USE PROTOCOL</span>
+        </button>
+      </div>
+
+      <!-- Diagnostics Telemetry Bar -->
+      <div class="diag-bar">
+        <div class="diag-item">
+          <div class="diag-label">Maker Dispatches</div>
+          <div class="diag-value">12 PROJECTS</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Neural Reflections</div>
+          <div class="diag-value">13 LOGS</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Core Protocols</div>
+          <div class="diag-value">05 MODULES</div>
+        </div>
+        <div class="diag-item">
+          <div class="diag-label">Security Clearance</div>
+          <div class="diag-value" style="color: var(--neon-green);">UNRESTRICTED</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Filter & Search Bar -->
+    <section class="filter-bar">
+      <div class="search-box-wrapper">
+        <span class="search-icon">&gt;</span>
+        <input type="text" id="deck-search" class="search-input" placeholder="SEARCH MATRIX (e.g. reverse engineering, remix, ecology, selfie)..." aria-label="Search dispatches and protocols">
+      </div>
+
+      <div class="filter-pills">
+        <button class="filter-btn active" data-filter="all">ALL NODES</button>
+        <button class="filter-btn" data-filter="protocols">PROTOCOLS</button>
+        <button class="filter-btn" data-filter="makes">MAKER LOGS</button>
+        <button class="filter-btn" data-filter="reflections">REFLECTIONS</button>
+        <button class="filter-btn" data-filter="ai-log">AI SYNTHESIS</button>
+      </div>
+    </section>
+
+    <!-- SECTION 1: CORE PROTOCOLS -->
+    <section id="protocols" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-cyan);">&gt;</span> CORE PROTOCOLS
+        </h2>
+        <span class="section-tag">// FOUNDATIONAL SYSTEM DIRECTIVES</span>
+      </div>
+
+      <div class="cyber-grid">
+        <!-- About Me -->
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.01]</span>
+            <span class="card-status core">DOSSIER</span>
+          </div>
+          <h3 class="card-title">Operative Dossier</h3>
+          <p class="card-desc">Personal profile, background, academic trajectory, and critical research interests in Digital Humanities.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">READ IN TERMINAL</button>
+            <a href="/DH101/pages/about.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AUTHOR DOSSIER</a>
+          </div>
+        </div>
+
+        <!-- How I Use AI -->
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.02]</span>
+            <span class="card-status online">POLICY</span>
+          </div>
+          <h3 class="card-title">How I Use AI</h3>
+          <p class="card-desc">Methodological framework, boundaries, ethical principles, and disclosure standards for human-machine co-creation.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'HOW I USE AI // PROTOCOL')">READ IN TERMINAL</button>
+            <a href="/DH101/pages/how-i-use-ai.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AI USE POLICY</a>
+          </div>
+        </div>
+
+        <!-- Accessibility -->
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.03]</span>
+            <span class="card-status logged">AUDIT</span>
+          </div>
+          <h3 class="card-title">Accessibility Statement</h3>
+          <p class="card-desc">Universal design considerations, screen reader readiness, semantic hierarchy, color contrast, and inclusive computing.</p>
+          <div class="card-actions">
+            <a href="/DH101/accessibility.html" class="card-btn" >READ ACCESSIBILITY STATEMENT</a>
+          </div>
+        </div>
+
+        <!-- Sustainability -->
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.04]</span>
+            <span class="card-status standby">ECOLOGY</span>
+          </div>
+          <h3 class="card-title">Sustainability</h3>
+          <p class="card-desc">Ecological footprint analysis of digital infrastructure, carbon costs of compute, and minimalist hosting paradigms.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/sustainability.html', 'SUSTAINABILITY MANIFESTO')">READ IN TERMINAL</button>
+            <a href="/DH101/pages/sustainability.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW SUSTAINABILITY STATEMENT</a>
+          </div>
+        </div>
+
+        <!-- Markdown Field Guide -->
+        <div class="cyber-card" data-category="protocols">
+          <div class="card-meta">
+            <span class="card-num">[PR.05]</span>
+            <span class="card-status core">SYNTAX</span>
+          </div>
+          <h3 class="card-title">Markdown Field Guide</h3>
+          <p class="card-desc">Technical manual on structured typography, front matter, relative asset linkage, and weekly reflection formatting.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('pages/markdown-guide.html', 'MARKDOWN FIELD GUIDE')">READ IN TERMINAL</button>
+            <a href="/DH101/pages/markdown-guide.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW MARKDOWN GUIDE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MAKER DISPATCHES -->
+    <section id="makes" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title"><span style="color: var(--neon-cyan);">&gt;</span> MAKER DISPATCHES // FABRICATION</h2>
+        <span class="section-tag">// ACTIVITY INDEX</span>
+      </div>
+      <p class="card-desc">Browse published activities, filter by tag, follow the course timeline, and open each activity record.</p>
+      <a class="cyber-btn primary" href="/DH101/makes/">OPEN THE MAKER DISPATCH INDEX</a>
+    </section>
+
+    
+    <!-- SECTION 3: NEURAL REFLECTIONS -->
+    <section id="reflections" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-magenta);">&gt;</span> NEURAL REFLECTIONS
+        </h2>
+        <span class="section-tag" style="color: var(--neon-magenta); border-color: var(--neon-magenta-dim);">// CRITICAL DISPATCHES & INQUIRY</span>
+      </div>
+
+      <div class="cyber-grid">
+        <!-- Week 1 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 01]</span>
+            <span class="card-status core">LOGGED</span>
+          </div>
+          <h3 class="card-title">What Counts as Making in the Age of AI?</h3>
+          <div class="reflection-prompt-box">
+            Making is no longer only about working directly with materials. It is about forming ideas, asking good questions, and choosing which results deserve to become the work.
+          </div>
+          <p class="card-desc">AI increases the speed of exploration, but relying on it too completely risks generic work and weaker critical thinking.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week01.md', 'WHAT COUNTS AS MAKING IN THE AGE OF AI?')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week01.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 2 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 02]</span>
+            <span class="card-status core">LOGGED</span>
+          </div>
+          <h3 class="card-title">AI and Human Identity</h3>
+          <div class="reflection-prompt-box">
+            AI cannot define humanity because it can process information about emotions without genuinely feeling or experiencing them.
+          </div>
+          <p class="card-desc">The risk is not that AI defines us, but that repeated dependence may flatten our own unique experience into predictable patterns.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week02.md', 'AI AND HUMAN IDENTITY')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week02.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 3 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 03]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">Authenticity and Identity with AI</h3>
+          <div class="reflection-prompt-box">
+            Authenticity means being true to my beliefs and keeping control over the final choices, even when AI contributes ideas or language.
+          </div>
+          <p class="card-desc">Using AI does not remove authenticity when the tool remains under our direction and our choices are honest.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week03.md', 'AUTHENTICITY AND IDENTITY WITH AI')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week03.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 4 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 04]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">AI as a Storytelling Collaborator</h3>
+          <div class="reflection-prompt-box">
+            AI can work as a collaborator by helping generate scenes and dialogue while the human writer provides the central idea and final judgment.
+          </div>
+          <p class="card-desc">AI becomes plagiarism only when it is used to copy another person’s work instead of developing an original direction.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week04.md', 'AI AS A STORYTELLING COLLABORATOR')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week04.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 5 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 05]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">Authorship and Remix Culture</h3>
+          <div class="reflection-prompt-box">
+            AI-made art is a collaboration between human choices and generated content, with the artist directing the idea, prompt, selection, and final form.
+          </div>
+          <p class="card-desc">Transparency about sources and changes is especially important in remix culture.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week05.md', 'AUTHORSHIP AND REMIX CULTURE')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week05.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 6 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 06]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">Machines Reading Literature</h3>
+          <div class="reflection-prompt-box">
+            Machine reading reveals structural patterns quickly, but it cannot experience why a word, voice, or passage has emotional force.
+          </div>
+          <p class="card-desc">If machines replace the interpretive process itself, we may lose the reason we wrestle with literature.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week06.md', 'MACHINES READING LITERATURE')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week06.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 7 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 07]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">AI, Power, Labor, and Environment</h3>
+          <div class="reflection-prompt-box">
+            AI reinforces global inequality: wealthy corporations control profits while communities in the Global South absorb mining, labor, water, and energy costs.
+          </div>
+          <p class="card-desc">The cloud is a physical system supported by extraction and invisible workers.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week07.md', 'AI, POWER, LABOR, AND ENVIRONMENT')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week07.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 8 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 08]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">Visible and Invisible AI Networks</h3>
+          <div class="reflection-prompt-box">
+            Network maps make corporations and institutions visible while hiding data workers, miners, environmental costs, and other sustaining labor.
+          </div>
+          <p class="card-desc">Visualizations reveal dependencies, but their choice of nodes and edges can also naturalize existing power.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week08.md', 'VISIBLE AND INVISIBLE AI NETWORKS')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week08.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 9 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 09]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">Human Creativity in Generative Work</h3>
+          <div class="reflection-prompt-box">
+            When AI generates endlessly, creativity moves toward curation, intentionality, and judgment rather than producing every result directly.
+          </div>
+          <p class="card-desc">The human remains the strategic director who sets boundaries and decides what meaningfully holds together.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week09.md', 'HUMAN CREATIVITY IN GENERATIVE WORK')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week09.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 10 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 10]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">AI, Play, Rules, and Narrative</h3>
+          <div class="reflection-prompt-box">
+            AI turns play into a conversation: fixed rules become constraints to negotiate, and narrative becomes a shared, emergent process.
+          </div>
+          <p class="card-desc">The human role shifts toward curating unpredictable possibilities and deciding what feels meaningful.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week10.md', 'AI, PLAY, RULES, AND NARRATIVE')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week10.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 11 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 11]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">The Invisible Work Behind AI</h3>
+          <div class="reflection-prompt-box">
+            Miners, data labelers, moderators, and maintenance workers sustain AI, while most profits and control flow upward to technology corporations.
+          </div>
+          <p class="card-desc">Making this global labor visible is necessary before these systems can become accountable.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week11.md', 'THE INVISIBLE WORK BEHIND AI')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week11.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 12 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 12]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">AI and Ecology</h3>
+          <div class="reflection-prompt-box">
+            AI’s rapid growth is placing pressure on water supplies, electricity grids, minerals, and waste systems while much of that cost remains hidden behind the screen.
+          </div>
+          <p class="card-desc">Ecological costs should be accepted only for critical uses, with transparency and renewable investment required.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week12.md', 'AI AND ECOLOGY')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week12.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+
+        <!-- Week 13 Reflection -->
+        <div class="cyber-card magenta" data-category="reflections">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-magenta);">[WEEK 13]</span>
+            <span class="card-status standby">STANDBY</span>
+          </div>
+          <h3 class="card-title">In-Between AI Futures</h3>
+          <div class="reflection-prompt-box">
+            A dystopian AI future may arrive through ordinary conveniences that slowly connect privacy, housing, work, and behavioral judgment.
+          </div>
+          <p class="card-desc">My speculative artifact asks what happens when caring language and automated decisions replace human accountability.</p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('reflections/week13.md', 'IN-BETWEEN AI FUTURES')">READ IN TERMINAL</button>
+            <a href="/DH101/reflections/week13.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN RESPONSE TEXT</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: AI LOG MATRIX -->
+    <section id="ai-log" style="margin-bottom: 3.5rem;">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span style="color: var(--neon-green);">&gt;</span> AI SYNTHESIS LOG // AUDIT TRAIL
+        </h2>
+        <span class="section-tag" style="color: var(--neon-green); border-color: var(--neon-green-dim);">// TRANSPARENCY & TRACEABILITY</span>
+      </div>
+
+      <div class="cyber-grid">
+        <div class="cyber-card" data-category="ai-log" style="grid-column: 1 / -1;">
+          <div class="card-meta">
+            <span class="card-num" style="color: var(--neon-green);">[AI.LOG.TEMPLATE]</span>
+            <span class="card-status online">AUDITABLE</span>
+          </div>
+          <h3 class="card-title">Machine Attribution & Prompt Ledger</h3>
+          <p class="card-desc">
+            All algorithmic assistance across the course is logged systematically: capturing exact prompts, model outputs, what was accepted or rejected, and the human critical reasoning driving each decision.
+          </p>
+          <div class="card-actions">
+            <button class="card-btn" onclick="openCyberDoc('ai-log/template-ai-log.md', 'AI SYNTHESIS LOG TEMPLATE')">INSPECT LOG TEMPLATE</button>
+            <a href="/DH101/ai-log/template-ai-log.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN AI ATTRIBUTION LOG TEMPLATE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Holographic Terminal Reader Modal -->
+  <div class="cyber-modal" id="cyber-modal">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div class="modal-title-wrapper">
+          <span class="modal-title" id="modal-doc-title">DOCUMENT TERMINAL</span>
+          <span class="modal-path" id="modal-doc-path">// protocol.md</span>
+        </div>
+        <div class="modal-controls">
+          <button class="hud-btn" id="modal-copy-btn">COPY MD</button>
+          <a href="#" id="modal-raw-link" target="_blank" class="hud-btn">RAW</a>
+          <button class="modal-close-btn" id="modal-close-btn">[X] CLOSE</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Markdown Streamed Here Dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cyber Footer -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-heading">DH101 // CRITICAL MAKING</div>
+        <p class="footer-text">
+          Digital Humanities 101 - Spring 2026. A speculative inquiry into fabrication, algorithmic agency, reverse engineering, and critical techno-resistance.
+        </p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CORE PROTOCOLS</div>
+        <ul class="footer-links">
+          <li><a href="/DH101/pages/about.html">// About Me</a></li>
+          <li><a href="/DH101/pages/how-i-use-ai.html">// How I Use AI</a></li>
+          <li><a href="/DH101/accessibility.html">// Accessibility Statement</a></li>
+          <li><a href="/DH101/pages/sustainability.html">// Sustainability Statement</a></li>
+          <li><a href="/DH101/pages/markdown-guide.html">// Markdown Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-heading">CYBERNETIC TELEMETRY</div>
+        <p class="footer-text">
+          NODE: DH101-MAIN<br>
+          HOST: GITHUB PAGES // JEKYLL READY<br>
+          INTERFACE: CYBERPUNK HUD v2.6<br>
+          ENCRYPTION: 256-BIT QUANTUM
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>&copy; 2026 DH101 OPERATIVE. MIT LICENSE.</div>
+      <div>NEURAL INTERFACE: ACTIVE // SECURE</div>
+    </div>
+  </footer>
+
+  <!-- Cyberpunk Interactive Script Engine -->
+  <script src="/DH101/assets/js/cyberpunk.js"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
-> **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+# The Invisible Work Behind AI
 
-# Week 11 Reflection
+The invisible labor behind AI spans a massive global supply chain that users rarely think about when interacting with a digital interface. At the foundation are the miners in places like the Democratic Republic of the Congo and the Lithium Triangle in South America, who extract cobalt, lithium, and rare-earth minerals under dangerous and insalubrious conditions for minimal pay. Beyond raw materials, there is also the unseen effort of data labelers, content moderators, and maintenance workers who sustain the infrastructure.
 
-Reflect 11: Who does the invisible work of AI, and who profits from it?
+We often view AI as an abstract, cloud-based technology, which completely obscures the physical human labor and environmental extraction required to manufacture the hardware and keep server networks running.
+
+Meanwhile, the profits flow almost entirely upward to major technology corporations, hardware manufacturers, and investors in wealthy nations. While low-wage workers in the Global South absorb the health, physical, and environmental risks of mineral extraction and data processing, the financial rewards and algorithmic control remain concentrated in the hands of a few technology executives. Making this invisible labor visible is an essential first step toward holding these systems accountable.
