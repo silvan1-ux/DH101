@@ -27,7 +27,6 @@ O site foi construído com uma direção de arte **minimalista e brutalista-edit
 - [Política de Uso de IA](pages/how-i-use-ai.md)
 - [Declaração de Acessibilidade](pages/accessibility.md)
 - [Sustentabilidade Digital](pages/sustainability.md)
-- [Guia de Formatação Markdown](pages/markdown-guide.md)
 
 ### Maker Dispatches (`makes/`)
 - [Week 01: Reverse Engineering](makes/week01.md)

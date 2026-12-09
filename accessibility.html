@@ -7,15 +7,16 @@ permalink: /accessibility.html
 
 <section aria-labelledby="accessibility-title">
   <h1 id="accessibility-title">Accessibility Statement</h1>
-  <p>This site was built by Natan Silva for DH 101.</p>
+  <p>This site was built by Natan Silva for DH 101 at Denison University. Designed as a high-contrast cyberdeck interface, this portfolio balances speculative aesthetic choices with inclusive web standards so that all visitors can navigate and read the archive effectively.</p>
 
-  <p>I have tried to make it accessible by:</p>
+  <h2>Specific Accessibility Implementations</h2>
   <ul>
-    <li>Adding descriptive alt text to all images across all week pages.</li>
-    <li>Ensuring high color contrast between text and background elements.</li>
-    <li>Replacing generic link anchors with descriptive text.</li>
-    <li>Structuring HTML semantically for better screen reader navigation.</li>
+    <li><strong>Semantic HTML5 Hierarchy:</strong> Every page uses structured landmarks (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;footer&gt;</code>) and a strict heading order (<code>H1</code> -&gt; <code>H2</code> -&gt; <code>H3</code>) to support logical screen reader navigation.</li>
+    <li><strong>Verified Color Contrast:</strong> Although the site features a dark-mode sci-fi aesthetic, primary body text and interactive buttons were tested using browser DevTools and Lighthouse to ensure strong contrast against dark backgrounds.</li>
+    <li><strong>Descriptive Alt Text &amp; Link Anchors:</strong> All visual artifacts, screenshots, and project media include descriptive <code>alt</code> attributes conveying their function and context, and generic links ("click here") were replaced with explicit action labels.</li>
+    <li><strong>Responsive &amp; Keyboard-Friendly Layout:</strong> The interface adapts cleanly across desktop and mobile viewports and supports keyboard focus navigation without trapping users in modal terminals.</li>
   </ul>
 
-  <p>If you encounter barriers, please contact me at <a href="mailto:silva_n1@denison.edu">silva_n1@denison.edu</a>.</p>
+  <h2>Feedback &amp; Contact</h2>
+  <p>If you encounter any accessibility barriers or require any artifact in an alternative format, please contact me at <a href="mailto:silva_n1@denison.edu">silva_n1@denison.edu</a>.</p>
 </section>
