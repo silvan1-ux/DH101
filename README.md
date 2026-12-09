@@ -27,7 +27,6 @@ This repository is styled as an immersive **Cyberpunk Cyberdeck** built with hig
 - [How I Use AI](pages/how-i-use-ai.md)
 - [Accessibility Audit](pages/accessibility.md)
 - [Sustainability Statement](pages/sustainability.md)
-- [Markdown Field Guide](pages/markdown-guide.md)
 
 ### Maker Dispatches (`makes/`)
 - [Week 01: Reverse Engineering](makes/week01.md)
