@@ -13,6 +13,11 @@ As Bender et al. highlight in *"On the Dangers of Stochastic Parrots,"* training
 
 ## Concrete Low-Impact Practices on This Site
 
+<details class="terminal-section" markdown="1">
+<summary>LOW-IMPACT DESIGN CHECKLIST // EXPAND</summary>
+
 1. **Static, Lightweight Architecture:** Built with clean, vanilla HTML and CSS hosted on GitHub Pages, avoiding heavy JavaScript frameworks, bloated dependencies, or constant server-side database queries.
 2. **Asset Optimization & Zero Trackers:** Images are compressed for fast loading, and the site avoids auto-playing background videos, heavy third-party embeds, or invasive analytics scripts that waste bandwidth and battery life.
 3. **Dark-Mode-First Interface:** The cyberdeck's dark background palette reduces pixel luminance and energy draw on modern OLED and AMOLED displays.
+
+</details>

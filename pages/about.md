@@ -11,9 +11,14 @@ I am Natan Silva, a Computer Science major and sophomore (Class of 2029) at Deni
 
 As a Computer Science student, I am trained to optimize efficiency, automate workflows, and solve technical problems. However, DH 101 challenged me to slow down and interrogate the social and material consequences of the tools I build. My critical research interests include:
 
+<details class="terminal-section" markdown="1">
+<summary>RESEARCH INTERESTS // EXPAND DOSSIER</summary>
+
 - **Critical Making & Materiality:** Moving beyond passive consumption of software to understand the cultural values embedded in code, interfaces, and hardware (drawing on Matt Ratto's framework of critical making).
 - **Epistemic Limits of Generative AI:** Investigating how large language models function as statistical predictors rather than conscious thinkers, and what happens when probabilistic text replaces human reasoning.
 - **Human-Centered Software Design:** Designing transparent, accessible, and intentional digital artifacts that augment human learning rather than bypassing it.
+
+</details>
 
 ## Thesis: Being Human in the Age of AI
 

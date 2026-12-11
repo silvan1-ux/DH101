@@ -70,6 +70,7 @@ layout: null
       </h1>
 
       <div class="hero-dispatch">
+        <span class="dispatch-readout">MISSION BRIEF // REFLECTIVE ARCHIVE</span>
         <p>
           [SYSTEM DISPATCH 2026]: Speculative inquiries into digital fabrication, algorithmic agency, reverse engineering, and techno-cultural resistance. Documenting weekly physical/computational artifacts, neural reflections, and ethical human-machine co-creation across the semester matrix.
           <span class="typed-cursor">_</span>
@@ -140,7 +141,7 @@ layout: null
 
       <div class="cyber-grid">
         <!-- About Me -->
-        <div class="cyber-card" data-category="protocols">
+        <div class="cyber-card" data-category="protocols" data-terminal-path="pages/about.html" data-terminal-title="OPERATIVE DOSSIER // ABOUT ME" tabindex="0" role="button" aria-label="Open Operative Dossier in terminal preview">
           <div class="card-meta">
             <span class="card-num">[PR.01]</span>
             <span class="card-status core">DOSSIER</span>
@@ -148,13 +149,13 @@ layout: null
           <h3 class="card-title">Operative Dossier</h3>
           <p class="card-desc">Personal profile, background, academic trajectory, and critical research interests in Digital Humanities.</p>
           <div class="card-actions">
-            <button class="card-btn" onclick="openCyberDoc('pages/about.html', 'OPERATIVE DOSSIER // ABOUT ME')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/about.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AUTHOR DOSSIER</a>
           </div>
+          <span class="card-open-cue" aria-hidden="true">[CLICK TO OPEN TERMINAL ↗]</span>
         </div>
 
         <!-- How I Use AI -->
-        <div class="cyber-card" data-category="protocols">
+        <div class="cyber-card" data-category="protocols" data-terminal-path="pages/how-i-use-ai.html" data-terminal-title="HOW I USE AI // PROTOCOL" tabindex="0" role="button" aria-label="Open How I Use AI in terminal preview">
           <div class="card-meta">
             <span class="card-num">[PR.02]</span>
             <span class="card-status online">POLICY</span>
@@ -162,13 +163,13 @@ layout: null
           <h3 class="card-title">How I Use AI</h3>
           <p class="card-desc">Methodological framework, boundaries, ethical principles, and disclosure standards for human-machine co-creation.</p>
           <div class="card-actions">
-            <button class="card-btn" onclick="openCyberDoc('pages/how-i-use-ai.html', 'HOW I USE AI // PROTOCOL')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/how-i-use-ai.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW AI USE POLICY</a>
           </div>
+          <span class="card-open-cue" aria-hidden="true">[CLICK TO OPEN TERMINAL ↗]</span>
         </div>
 
         <!-- Accessibility -->
-        <div class="cyber-card" data-category="protocols">
+        <div class="cyber-card" data-category="protocols" data-terminal-path="accessibility.html" data-terminal-title="ACCESSIBILITY STATEMENT" tabindex="0" role="button" aria-label="Open Accessibility Statement in terminal preview">
           <div class="card-meta">
             <span class="card-num">[PR.03]</span>
             <span class="card-status logged">AUDIT</span>
@@ -176,12 +177,13 @@ layout: null
           <h3 class="card-title">Accessibility Statement</h3>
           <p class="card-desc">Universal design considerations, screen reader readiness, semantic hierarchy, color contrast, and inclusive computing.</p>
           <div class="card-actions">
-            <a href="{{ site.baseurl }}/accessibility.html" class="card-btn" >READ ACCESSIBILITY STATEMENT</a>
+            <a href="{{ site.baseurl }}/accessibility.html" class="card-btn secondary">READ ACCESSIBILITY STATEMENT</a>
           </div>
+          <span class="card-open-cue" aria-hidden="true">[CLICK TO OPEN TERMINAL ↗]</span>
         </div>
 
         <!-- Sustainability -->
-        <div class="cyber-card" data-category="protocols">
+        <div class="cyber-card" data-category="protocols" data-terminal-path="pages/sustainability.html" data-terminal-title="SUSTAINABILITY MANIFESTO" tabindex="0" role="button" aria-label="Open Sustainability Statement in terminal preview">
           <div class="card-meta">
             <span class="card-num">[PR.04]</span>
             <span class="card-status standby">ECOLOGY</span>
@@ -189,9 +191,9 @@ layout: null
           <h3 class="card-title">Sustainability</h3>
           <p class="card-desc">Ecological footprint analysis of digital infrastructure, carbon costs of compute, and minimalist hosting paradigms.</p>
           <div class="card-actions">
-            <button class="card-btn" onclick="openCyberDoc('pages/sustainability.html', 'SUSTAINABILITY MANIFESTO')">READ IN TERMINAL</button>
             <a href="{{ site.baseurl }}/pages/sustainability.html" class="card-btn secondary" target="_blank" rel="noopener noreferrer">VIEW SUSTAINABILITY STATEMENT</a>
           </div>
+          <span class="card-open-cue" aria-hidden="true">[CLICK TO OPEN TERMINAL ↗]</span>
         </div>
 
       </div>
@@ -630,7 +632,7 @@ layout: null
       </div>
 
       <div class="cyber-grid">
-        <div class="cyber-card" data-category="ai-log" style="grid-column: 1 / -1;">
+        <div class="cyber-card" data-category="ai-log" data-terminal-path="ai-log/template-ai-log.md" data-terminal-title="AI USE LOG" tabindex="0" role="button" aria-label="Open AI Use Log in terminal preview" style="grid-column: 1 / -1;">
           <div class="card-meta">
             <span class="card-num" style="color: var(--neon-green);">[AI.LOG.LEDGER]</span>
             <span class="card-status online">AUDITABLE</span>
@@ -640,9 +642,9 @@ layout: null
             All algorithmic assistance across the course is logged systematically: capturing exact prompts, model outputs, what was accepted or rejected, and the human critical reasoning driving each decision.
           </p>
           <div class="card-actions">
-            <button class="card-btn" onclick="openCyberDoc('ai-log/template-ai-log.md', 'AI USE LOG')">INSPECT AI USE LOG</button>
             <a href="{{ site.baseurl }}/ai-log/template-ai-log.md" class="card-btn secondary" target="_blank" rel="noopener noreferrer">OPEN AI USE LOG</a>
           </div>
+          <span class="card-open-cue" aria-hidden="true">[CLICK TO OPEN TERMINAL ↗]</span>
         </div>
       </div>
     </section>

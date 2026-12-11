@@ -268,6 +268,23 @@
 
     let currentMarkdown = '';
 
+    document.querySelectorAll('.cyber-card[data-terminal-path]').forEach((card) => {
+      const openCardPreview = () => {
+        window.openCyberDoc(card.dataset.terminalPath, card.dataset.terminalTitle);
+      };
+
+      card.addEventListener('click', (event) => {
+        if (event.target.closest('a, button')) return;
+        openCardPreview();
+      });
+
+      card.addEventListener('keydown', (event) => {
+        if (event.target !== card || (event.key !== 'Enter' && event.key !== ' ')) return;
+        event.preventDefault();
+        openCardPreview();
+      });
+    });
+
     window.openCyberDoc = async function (filePath, title) {
       cyberAudio.init();
       cyberAudio.playClick();
